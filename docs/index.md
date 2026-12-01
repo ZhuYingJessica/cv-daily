@@ -7,7 +7,7 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.11.30
+## Updated on 2026.12.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## SLAM
@@ -2934,6 +2934,13 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-30**|**No Trigger, No Clock: Calibrating Event-RGB Cameras for Dynamic 3D Geometry**|Wanqi Yuan et.al.|[2611.41686](http://arxiv.org/abs/2611.41686)|null|
+|**2026-11-30**|**A Dataset and Benchmark for End-of-Life Desktop Disassembly**|Chang Liu et.al.|[2611.41449](http://arxiv.org/abs/2611.41449)|null|
+|**2026-11-30**|**IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction**|Guanfeng Tang et.al.|[2611.41178](http://arxiv.org/abs/2611.41178)|**[link](https://github.com/Crist-123/IGGLoop)**|
+|**2026-11-30**|**PhysQ2QBench: Trustworthy Evaluation of Physical Consistency in Video Generation from Qualitative to Quantitative**|Yakun Cui et.al.|[2611.40807](http://arxiv.org/abs/2611.40807)|null|
+|**2026-11-29**|**DIAPASON: Quantization-Aware Self-Distillation for Classification and Dense Prediction on the GAP9 Microcontroller**|Eugenio Lomurno et.al.|[2611.39696](http://arxiv.org/abs/2611.39696)|null|
+|**2026-11-27**|**Learning Geometry-Aware Spatio-Temporal Representations for Depth-Enhanced Visual Relocalization**|Deben Lu et.al.|[2611.38215](http://arxiv.org/abs/2611.38215)|null|
+|**2026-11-27**|**When 3DGS Meets Narrow Baselines**|Xiao Zhang et.al.|[2611.36925](http://arxiv.org/abs/2611.36925)|null|
 |**2026-11-26**|**Bifurcation and Nodal Structure of Periodic Gravity Waves with a Density Jump**|Yanlong Fan et.al.|[2611.35781](http://arxiv.org/abs/2611.35781)|null|
 |**2026-11-25**|**SynthHair: Leveraging MetaHumans for a High-Quality 4K Hair Matting Dataset**|Markus Karmann et.al.|[2611.35303](http://arxiv.org/abs/2611.35303)|null|
 |**2026-11-25**|**Plausible Is Not Proven: Testing Failure Explanations in Monocular Depth Estimation**|Zeeshan Ali et.al.|[2611.34393](http://arxiv.org/abs/2611.34393)|null|
@@ -2943,9 +2950,9 @@ layout: default
 |**2026-11-24**|**Mind the Band: The Hidden Frequency Variable in Geometric RoPE**|Seonghyun Jin et.al.|[2611.32171](http://arxiv.org/abs/2611.32171)|null|
 |**2026-11-24**|**EventSSM: Causal Spatial-State Modelling for Asynchronous Events Event-Depth Estimation**|Sadiq O. Macaulay et.al.|[2611.31720](http://arxiv.org/abs/2611.31720)|null|
 |**2026-11-23**|**Anchoring VAE Fine-Tuning to Its Latent Diffusion Prior**|Rafael Bischof et.al.|[2611.31651](http://arxiv.org/abs/2611.31651)|null|
-|**2026-11-23**|**BridgeMVS: Bridging Multi-View Stereo and Monodepth via Bidirectional Dynamic Fusion**|Jianfei Jiang et.al.|[2611.30787](http://arxiv.org/abs/2611.30787)|**[link](https://github.com/JianfeiJ/BridgeMVS)**|
+|**2026-11-23**|**BridgeMVS: Bridging Multi-View Stereo and Monodepth via Bidirectional Dynamic Fusion**|Jianfei Jiang et.al.|[2611.30787](http://arxiv.org/abs/2611.30787)|null|
 |**2026-11-23**|**EgoDepth-Bench: Benchmarking Metric Depth for Egocentric Manipulation**|Yuan Gao et.al.|[2611.30734](http://arxiv.org/abs/2611.30734)|null|
-|**2026-11-24**|**ViDiHand2: Unifying Video Diffusion Priors and Hand Geometry for 3D Hand Motion Reconstruction in the Wild**|Yuxi Wang et.al.|[2611.30597](http://arxiv.org/abs/2611.30597)|**[link](https://github.com/vidihand2/vidihand2.github.io)**|
+|**2026-11-24**|**ViDiHand2: Unifying Video Diffusion Priors and Hand Geometry for 3D Hand Motion Reconstruction in the Wild**|Yuxi Wang et.al.|[2611.30597](http://arxiv.org/abs/2611.30597)|null|
 |**2026-11-22**|**A ROS2 based Human-In-The-Loop Framework for UAV Search and Rescue Operations**|Anubhav Pandey et.al.|[2611.29507](http://arxiv.org/abs/2611.29507)|null|
 |**2026-11-25**|**RVLM: Fewer Tokens, Better Resolution Scaling, Fine-Grained Spatial Grounding**|Savya Khosla et.al.|[2611.29146](http://arxiv.org/abs/2611.29146)|null|
 |**2026-11-21**|**Seeing 3D Occupancy Through Scene-Adaptive Projection**|Yuan Wu et.al.|[2611.28629](http://arxiv.org/abs/2611.28629)|null|
@@ -4311,6 +4318,19 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-30**|**Generative Models are Generalist Multi-Task Dense Predictors**|Yangyang Xu et.al.|[2611.41576](http://arxiv.org/abs/2611.41576)|null|
+|**2026-11-30**|**Towards True Multispectral Vision-Language Models for Earth Observation**|Filip Wolf et.al.|[2611.40970](http://arxiv.org/abs/2611.40970)|null|
+|**2026-11-29**|**Filtering Framework for Aircraft Localization During Taxiing Using Semantic Segmentation**|Eleanor J. Prince et.al.|[2611.40163](http://arxiv.org/abs/2611.40163)|null|
+|**2026-11-29**|**Quantifying roof damage after wind hazards: two-phase transformer-based segmentation of post-event aerial imagery**|Weihe Sun et.al.|[2611.40103](http://arxiv.org/abs/2611.40103)|null|
+|**2026-11-29**|**Semantically Disentangled Attention for Multi-Camera Road Segmentation under Missing Camera Conditions**|Vijay John et.al.|[2611.39878](http://arxiv.org/abs/2611.39878)|null|
+|**2026-11-29**|**To Add or Not to Add: Training-Free Contribution Prediction of New Images**|Ümit Mert Çağlar et.al.|[2611.39528](http://arxiv.org/abs/2611.39528)|null|
+|**2026-11-28**|**Low-Rank Weight Sharing for Neural Architecture Search**|Dhanush M et.al.|[2611.39067](http://arxiv.org/abs/2611.39067)|null|
+|**2026-11-28**|**TriLICT: Native LiDAR Image and Camera Fusion for Robust Semantic Segmentation**|Haizhou Zhang et.al.|[2611.38897](http://arxiv.org/abs/2611.38897)|null|
+|**2026-11-28**|**From Trees to Transformers: Semantic Segmentation of Stellar Streams in Cosmological Simulations**|Viraj Ekanayaka et.al.|[2611.38417](http://arxiv.org/abs/2611.38417)|null|
+|**2026-11-27**|**Perception Modules Meet End-to-End Driving**|Fuyang Zhang et.al.|[2611.38219](http://arxiv.org/abs/2611.38219)|null|
+|**2026-11-26**|**CoHiD: Confidence-Aware Hyperbolic Image-to-LiDAR Distillation for LiDAR Representation Learning**|Kaushik Roy et.al.|[2611.38061](http://arxiv.org/abs/2611.38061)|null|
+|**2026-11-30**|**AdaSeg: Image-Adaptive Configuration for Open-Vocabulary Remote Sensing Semantic Segmentation**|Shijun Meng et.al.|[2611.37175](http://arxiv.org/abs/2611.37175)|null|
+|**2026-11-27**|**PhraseSAM: Phrase Selection and Class Correction for Open-Vocabulary Remote Sensing Segmentation**|Zining Zhu et.al.|[2611.36989](http://arxiv.org/abs/2611.36989)|null|
 |**2026-11-26**|**ReHaSP: Relocating and harvesting structural priors for unsupervised semantic segmentation of 3D point clouds**|Zhenghao Zhang et.al.|[2611.36276](http://arxiv.org/abs/2611.36276)|null|
 |**2026-11-26**|**Randomized Manifold Smoothing for Formal Robustness to Semantic Perturbations**|Daniya Niazi et.al.|[2611.36126](http://arxiv.org/abs/2611.36126)|null|
 |**2026-11-26**|**GeoDINO: A Unified Geometry-Aware Framework for Multimodal Remote Sensing Semantic Segmentation Across Domains**|Shufan Cheng et.al.|[2611.36058](http://arxiv.org/abs/2611.36058)|null|
