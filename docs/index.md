@@ -7,7 +7,7 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.01
+## Updated on 2026.12.02
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## SLAM
@@ -2934,9 +2934,14 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-01**|**$\mathbf{D^4}$ : Dense Depth from Differential Defocus**|Tianao Li et.al.|[2612.02375](http://arxiv.org/abs/2612.02375)|null|
+|**2026-12-01**|**What and Where: Side-Decoupled Language-Image Pre-Training**|Jinghua Hou et.al.|[2612.02243](http://arxiv.org/abs/2612.02243)|**[link](https://github.com/hku-sail/SdLIP)**|
+|**2026-12-01**|**TransLayers: Video Layered Depth Recovery in Transparent Scenes**|Jiyuan Hu et.al.|[2612.01792](http://arxiv.org/abs/2612.01792)|null|
+|**2026-12-01**|**Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images**|Jonathan Sterckx et.al.|[2612.01372](http://arxiv.org/abs/2612.01372)|null|
+|**2026-11-30**|**Revisiting Rotary Frequencies for Multi-View Attention**|Tianhan Xu et.al.|[2612.00223](http://arxiv.org/abs/2612.00223)|null|
 |**2026-11-30**|**No Trigger, No Clock: Calibrating Event-RGB Cameras for Dynamic 3D Geometry**|Wanqi Yuan et.al.|[2611.41686](http://arxiv.org/abs/2611.41686)|null|
 |**2026-11-30**|**A Dataset and Benchmark for End-of-Life Desktop Disassembly**|Chang Liu et.al.|[2611.41449](http://arxiv.org/abs/2611.41449)|null|
-|**2026-11-30**|**IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction**|Guanfeng Tang et.al.|[2611.41178](http://arxiv.org/abs/2611.41178)|**[link](https://github.com/Crist-123/IGGLoop)**|
+|**2026-12-01**|**IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction**|Guanfeng Tang et.al.|[2611.41178](http://arxiv.org/abs/2611.41178)|null|
 |**2026-11-30**|**PhysQ2QBench: Trustworthy Evaluation of Physical Consistency in Video Generation from Qualitative to Quantitative**|Yakun Cui et.al.|[2611.40807](http://arxiv.org/abs/2611.40807)|null|
 |**2026-11-29**|**DIAPASON: Quantization-Aware Self-Distillation for Classification and Dense Prediction on the GAP9 Microcontroller**|Eugenio Lomurno et.al.|[2611.39696](http://arxiv.org/abs/2611.39696)|null|
 |**2026-11-27**|**Learning Geometry-Aware Spatio-Temporal Representations for Depth-Enhanced Visual Relocalization**|Deben Lu et.al.|[2611.38215](http://arxiv.org/abs/2611.38215)|null|
@@ -4318,8 +4323,11 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-01**|**What and Where: Side-Decoupled Language-Image Pre-Training**|Jinghua Hou et.al.|[2612.02243](http://arxiv.org/abs/2612.02243)|null|
+|**2026-12-01**|**Unified 4D Reconstructor: Feed-Forward Dynamic Scene Reconstruction from Monocular Video with State Space Models**|Masahiro Ogawa et.al.|[2612.01487](http://arxiv.org/abs/2612.01487)|null|
+|**2026-12-01**|**Task-Adaptive Local Rate Control for Neural Video Coding for Machines**|Marc Windsheimer et.al.|[2612.01327](http://arxiv.org/abs/2612.01327)|null|
 |**2026-11-30**|**Generative Models are Generalist Multi-Task Dense Predictors**|Yangyang Xu et.al.|[2611.41576](http://arxiv.org/abs/2611.41576)|null|
-|**2026-11-30**|**Towards True Multispectral Vision-Language Models for Earth Observation**|Filip Wolf et.al.|[2611.40970](http://arxiv.org/abs/2611.40970)|null|
+|**2026-12-01**|**Towards True Multispectral Vision-Language Models for Earth Observation**|Filip Wolf et.al.|[2611.40970](http://arxiv.org/abs/2611.40970)|null|
 |**2026-11-29**|**Filtering Framework for Aircraft Localization During Taxiing Using Semantic Segmentation**|Eleanor J. Prince et.al.|[2611.40163](http://arxiv.org/abs/2611.40163)|null|
 |**2026-11-29**|**Quantifying roof damage after wind hazards: two-phase transformer-based segmentation of post-event aerial imagery**|Weihe Sun et.al.|[2611.40103](http://arxiv.org/abs/2611.40103)|null|
 |**2026-11-29**|**Semantically Disentangled Attention for Multi-Camera Road Segmentation under Missing Camera Conditions**|Vijay John et.al.|[2611.39878](http://arxiv.org/abs/2611.39878)|null|
