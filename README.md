@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.02
+## Updated on 2026.12.04
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -18,8 +18,15 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**Padding Picks a Corner: Understanding and Mitigating the Corner Sink in Hierarchical Vision Transformers**|Ziang Fu et.al.|[2612.05489](http://arxiv.org/abs/2612.05489)|null|
+|**2026-12-03**|**Your 3D Tracker Can Do Better Without Retraining**|Seokyeong Lee et.al.|[2612.04828](http://arxiv.org/abs/2612.04828)|**[link](https://github.com/cvlab-kaist/TrackOpt)**|
+|**2026-12-02**|**4Sight: Feed-Forward 4D Reconstruction in the Dark**|Ruirui Lin et.al.|[2612.04715](http://arxiv.org/abs/2612.04715)|null|
+|**2026-12-02**|**Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation**|Yang Yi et.al.|[2612.04330](http://arxiv.org/abs/2612.04330)|**[link](https://github.com/yy-yi/StageCraft)**|
+|**2026-12-02**|**AdaVGGT: Self-Supervised Test-Time Adaptation of VGGT**|Yao Shan et.al.|[2612.03732](http://arxiv.org/abs/2612.03732)|null|
+|**2026-12-03**|**World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution**|Jianjie Fang et.al.|[2612.03472](http://arxiv.org/abs/2612.03472)|null|
+|**2026-12-01**|**Investigating the Robustness of Multi-Model Driving Perception to a Joint Physical Patch**|Sergey Muravlev et.al.|[2612.02676](http://arxiv.org/abs/2612.02676)|null|
 |**2026-12-01**|**$\mathbf{D^4}$ : Dense Depth from Differential Defocus**|Tianao Li et.al.|[2612.02375](http://arxiv.org/abs/2612.02375)|null|
-|**2026-12-01**|**What and Where: Side-Decoupled Language-Image Pre-Training**|Jinghua Hou et.al.|[2612.02243](http://arxiv.org/abs/2612.02243)|**[link](https://github.com/hku-sail/SdLIP)**|
+|**2026-12-01**|**What and Where: Side-Decoupled Language-Image Pre-Training**|Jinghua Hou et.al.|[2612.02243](http://arxiv.org/abs/2612.02243)|null|
 |**2026-12-01**|**TransLayers: Video Layered Depth Recovery in Transparent Scenes**|Jiyuan Hu et.al.|[2612.01792](http://arxiv.org/abs/2612.01792)|null|
 |**2026-12-01**|**Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images**|Jonathan Sterckx et.al.|[2612.01372](http://arxiv.org/abs/2612.01372)|null|
 |**2026-11-30**|**Revisiting Rotary Frequencies for Multi-View Attention**|Tianhan Xu et.al.|[2612.00223](http://arxiv.org/abs/2612.00223)|null|
@@ -1403,17 +1410,25 @@
 |**2019-01-29**|**Monocular Depth Estimation: A Survey**|Amlaan Bhoi et.al.|[1901.09402](http://arxiv.org/abs/1901.09402)|null|
 |**2018-09-13**|**Monocular Depth Estimation by Learning from Heterogeneous Datasets**|Akhil Gurram et.al.|[1803.08018](http://arxiv.org/abs/1803.08018)|null|
 
-<p align=right>(<a href=#updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
 ## Semactic Segmentation
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model**|Chenhui Dong et.al.|[2612.06159](http://arxiv.org/abs/2612.06159)|null|
+|**2026-12-03**|**Photo2Pano: Calibration-Free Cross-Modal Camera Orientation and Field-of-View Estimation by Matching Photographs to Synthetic Panoramas**|Martin Kubicka et.al.|[2612.05452](http://arxiv.org/abs/2612.05452)|null|
+|**2026-12-02**|**Automated 3D Damage Mapping of Historical Covered Timber Bridges Using Multi-View UAV Imagery**|Aser M. Eissa et.al.|[2612.04619](http://arxiv.org/abs/2612.04619)|null|
+|**2026-12-02**|**When Text Lies, Patches Don't: Jacobian Lenses for Object Hallucination Detection in Multimodal LLMs**|Davide Bucciarelli et.al.|[2612.04517](http://arxiv.org/abs/2612.04517)|null|
+|**2026-12-02**|**Beyond Pixel-wise Supervision: Local Structure Regularization for Semantic Segmentation**|Wei Huang et.al.|[2612.04084](http://arxiv.org/abs/2612.04084)|null|
+|**2026-12-02**|**Efficient Multi-View 3D Perception by Dynamic Layer Selection (DLS3D)**|Danish Nazir et.al.|[2612.03469](http://arxiv.org/abs/2612.03469)|null|
+|**2026-12-02**|**Human-in-the-Loop Dual-Branch Adaptation for Point Cloud Semantic Segmentation Under Domain Shift and Class Mismatch**|Peng Zhang et.al.|[2612.03265](http://arxiv.org/abs/2612.03265)|null|
+|**2026-12-01**|**Investigating the Robustness of Multi-Model Driving Perception to a Joint Physical Patch**|Sergey Muravlev et.al.|[2612.02676](http://arxiv.org/abs/2612.02676)|null|
 |**2026-12-01**|**What and Where: Side-Decoupled Language-Image Pre-Training**|Jinghua Hou et.al.|[2612.02243](http://arxiv.org/abs/2612.02243)|null|
 |**2026-12-01**|**Unified 4D Reconstructor: Feed-Forward Dynamic Scene Reconstruction from Monocular Video with State Space Models**|Masahiro Ogawa et.al.|[2612.01487](http://arxiv.org/abs/2612.01487)|null|
 |**2026-12-01**|**Task-Adaptive Local Rate Control for Neural Video Coding for Machines**|Marc Windsheimer et.al.|[2612.01327](http://arxiv.org/abs/2612.01327)|null|
 |**2026-11-30**|**Generative Models are Generalist Multi-Task Dense Predictors**|Yangyang Xu et.al.|[2611.41576](http://arxiv.org/abs/2611.41576)|null|
-|**2026-12-01**|**Towards True Multispectral Vision-Language Models for Earth Observation**|Filip Wolf et.al.|[2611.40970](http://arxiv.org/abs/2611.40970)|null|
+|**2026-12-03**|**Towards True Multispectral Vision-Language Models for Earth Observation**|Filip Wolf et.al.|[2611.40970](http://arxiv.org/abs/2611.40970)|null|
 |**2026-11-29**|**Filtering Framework for Aircraft Localization During Taxiing Using Semantic Segmentation**|Eleanor J. Prince et.al.|[2611.40163](http://arxiv.org/abs/2611.40163)|null|
 |**2026-11-29**|**Quantifying roof damage after wind hazards: two-phase transformer-based segmentation of post-event aerial imagery**|Weihe Sun et.al.|[2611.40103](http://arxiv.org/abs/2611.40103)|null|
 |**2026-11-29**|**Semantically Disentangled Attention for Multi-Camera Road Segmentation under Missing Camera Conditions**|Vijay John et.al.|[2611.39878](http://arxiv.org/abs/2611.39878)|null|
@@ -1423,7 +1438,7 @@
 |**2026-11-28**|**From Trees to Transformers: Semantic Segmentation of Stellar Streams in Cosmological Simulations**|Viraj Ekanayaka et.al.|[2611.38417](http://arxiv.org/abs/2611.38417)|null|
 |**2026-11-27**|**Perception Modules Meet End-to-End Driving**|Fuyang Zhang et.al.|[2611.38219](http://arxiv.org/abs/2611.38219)|null|
 |**2026-11-26**|**CoHiD: Confidence-Aware Hyperbolic Image-to-LiDAR Distillation for LiDAR Representation Learning**|Kaushik Roy et.al.|[2611.38061](http://arxiv.org/abs/2611.38061)|null|
-|**2026-11-30**|**AdaSeg: Image-Adaptive Configuration for Open-Vocabulary Remote Sensing Semantic Segmentation**|Shijun Meng et.al.|[2611.37175](http://arxiv.org/abs/2611.37175)|null|
+|**2026-12-03**|**AdaSeg: Image-Adaptive Configuration for Open-Vocabulary Remote Sensing Semantic Segmentation**|Shijun Meng et.al.|[2611.37175](http://arxiv.org/abs/2611.37175)|null|
 |**2026-11-27**|**PhraseSAM: Phrase Selection and Class Correction for Open-Vocabulary Remote Sensing Segmentation**|Zining Zhu et.al.|[2611.36989](http://arxiv.org/abs/2611.36989)|null|
 |**2026-11-26**|**ReHaSP: Relocating and harvesting structural priors for unsupervised semantic segmentation of 3D point clouds**|Zhenghao Zhang et.al.|[2611.36276](http://arxiv.org/abs/2611.36276)|null|
 |**2026-11-26**|**Randomized Manifold Smoothing for Formal Robustness to Semantic Perturbations**|Daniya Niazi et.al.|[2611.36126](http://arxiv.org/abs/2611.36126)|null|
@@ -3938,7 +3953,7 @@
 |**2016-11-15**|**Improving Spatial Codification in Semantic Segmentation**|Carles Ventura et.al.|[1505.07409](http://arxiv.org/abs/1505.07409)|null|
 |**2013-11-15**|**A Study of Actor and Action Semantic Retention in Video Supervoxel Segmentation**|Chenliang Xu et.al.|[1311.3318](http://arxiv.org/abs/1311.3318)|null|
 
-<p align=right>(<a href=#updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
