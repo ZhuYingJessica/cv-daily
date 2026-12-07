@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.06
+## Updated on 2026.12.07
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -18,10 +18,15 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-04**|**Rethinking Efficient Multi-view 3D Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies**|Xuefeng Jiang et.al.|[2612.07812](http://arxiv.org/abs/2612.07812)|null|
+|**2026-12-04**|**Towards a Procedural Gastrointestinal Tract Simulator for Surgical Autonomy**|Anmol Gupta et.al.|[2612.06937](http://arxiv.org/abs/2612.06937)|null|
+|**2026-12-04**|**Visual Autoregressive Modeling Through Online Multi-Scale Preference Optimization for Low-Level Image Perception**|Ziqi Zhou et.al.|[2612.06785](http://arxiv.org/abs/2612.06785)|null|
+|**2026-12-04**|**AffineUp: Rethinking Feature Upsampling through Supervision and Representation**|Yiming Ma et.al.|[2612.06770](http://arxiv.org/abs/2612.06770)|null|
+|**2026-12-03**|**Robust3R: Feed-Forward 3D Reconstruction from Unreliable Multimodal Data**|Ramil Khafizov et.al.|[2612.06591](http://arxiv.org/abs/2612.06591)|null|
 |**2026-12-03**|**Padding Picks a Corner: Understanding and Mitigating the Corner Sink in Hierarchical Vision Transformers**|Ziang Fu et.al.|[2612.05489](http://arxiv.org/abs/2612.05489)|null|
-|**2026-12-03**|**Your 3D Tracker Can Do Better Without Retraining**|Seokyeong Lee et.al.|[2612.04828](http://arxiv.org/abs/2612.04828)|**[link](https://github.com/cvlab-kaist/TrackOpt)**|
+|**2026-12-03**|**Your 3D Tracker Can Do Better Without Retraining**|Seokyeong Lee et.al.|[2612.04828](http://arxiv.org/abs/2612.04828)|null|
 |**2026-12-02**|**4Sight: Feed-Forward 4D Reconstruction in the Dark**|Ruirui Lin et.al.|[2612.04715](http://arxiv.org/abs/2612.04715)|null|
-|**2026-12-02**|**Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation**|Yang Yi et.al.|[2612.04330](http://arxiv.org/abs/2612.04330)|**[link](https://github.com/yy-yi/StageCraft)**|
+|**2026-12-02**|**Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation**|Yang Yi et.al.|[2612.04330](http://arxiv.org/abs/2612.04330)|null|
 |**2026-12-02**|**AdaVGGT: Self-Supervised Test-Time Adaptation of VGGT**|Yao Shan et.al.|[2612.03732](http://arxiv.org/abs/2612.03732)|null|
 |**2026-12-03**|**World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution**|Jianjie Fang et.al.|[2612.03472](http://arxiv.org/abs/2612.03472)|null|
 |**2026-12-01**|**Investigating the Robustness of Multi-Model Driving Perception to a Joint Physical Patch**|Sergey Muravlev et.al.|[2612.02676](http://arxiv.org/abs/2612.02676)|null|
@@ -1410,12 +1415,17 @@
 |**2019-01-29**|**Monocular Depth Estimation: A Survey**|Amlaan Bhoi et.al.|[1901.09402](http://arxiv.org/abs/1901.09402)|null|
 |**2018-09-13**|**Monocular Depth Estimation by Learning from Heterogeneous Datasets**|Akhil Gurram et.al.|[1803.08018](http://arxiv.org/abs/1803.08018)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
 
 ## Semactic Segmentation
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-04**|**UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes**|Yuchen Xie et.al.|[2612.07585](http://arxiv.org/abs/2612.07585)|null|
+|**2026-12-04**|**FlexPT: Learning Flexible Poin Transformers with FlexBuckets**|Qinghe Liu et.al.|[2612.07476](http://arxiv.org/abs/2612.07476)|null|
+|**2026-12-04**|**AffineUp: Rethinking Feature Upsampling through Supervision and Representation**|Yiming Ma et.al.|[2612.06770](http://arxiv.org/abs/2612.06770)|null|
+|**2026-12-04**|**SAKI: Semantic-Aware Mask Distillation for Open-Vocabulary Dense Perception**|Ruosen Liao et.al.|[2612.06766](http://arxiv.org/abs/2612.06766)|null|
+|**2026-12-04**|**PhyMulti3D: Physics-Guided Multimodal 3D Reconstruction via Explicit Radar-Camera Geometric Association**|Chi-Shiang Gau et.al.|[2612.06674](http://arxiv.org/abs/2612.06674)|null|
 |**2026-12-03**|**RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model**|Chenhui Dong et.al.|[2612.06159](http://arxiv.org/abs/2612.06159)|null|
 |**2026-12-03**|**Photo2Pano: Calibration-Free Cross-Modal Camera Orientation and Field-of-View Estimation by Matching Photographs to Synthetic Panoramas**|Martin Kubicka et.al.|[2612.05452](http://arxiv.org/abs/2612.05452)|null|
 |**2026-12-02**|**Automated 3D Damage Mapping of Historical Covered Timber Bridges Using Multi-View UAV Imagery**|Aser M. Eissa et.al.|[2612.04619](http://arxiv.org/abs/2612.04619)|null|
@@ -3953,7 +3963,7 @@
 |**2016-11-15**|**Improving Spatial Codification in Semantic Segmentation**|Carles Ventura et.al.|[1505.07409](http://arxiv.org/abs/1505.07409)|null|
 |**2013-11-15**|**A Study of Actor and Action Semantic Retention in Video Supervoxel Segmentation**|Chenliang Xu et.al.|[1311.3318](http://arxiv.org/abs/1311.3318)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
