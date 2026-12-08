@@ -7,7 +7,7 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.07
+## Updated on 2026.12.08
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## SLAM
@@ -2934,6 +2934,13 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-07**|**MonoManiac: A Discriminative Method for Flying-Pixel-Free Monocular Metric Geometry Estimation Without Compromising Surface Smoothness**|Alexandre Olech et.al.|[2612.11021](http://arxiv.org/abs/2612.11021)|null|
+|**2026-12-07**|**DMVA-GS: Depth-guided Generalizable 3D Gaussian Splatting with Multi-scale Voxel Attention Fusion**|Shu Chen et.al.|[2612.10864](http://arxiv.org/abs/2612.10864)|null|
+|**2026-12-06**|**RePDepth: Redesigning Lightweight Monocular Depth Estimation Beyond Straightforward Scaling**|Kai Yin et.al.|[2612.10082](http://arxiv.org/abs/2612.10082)|null|
+|**2026-12-06**|**Discrete log-concavity: Integrability, half-space depth, and random polytopes**|Minas Pafis et.al.|[2612.09896](http://arxiv.org/abs/2612.09896)|null|
+|**2026-12-06**|**From Unified Scene Tokens to Adaptive Gaussians for Compact 3D Reconstruction and Understanding**|Renhe Zhang et.al.|[2612.09495](http://arxiv.org/abs/2612.09495)|null|
+|**2026-12-05**|**Geometry-Aware Token Reduction for Zero-Shot Monocular Depth Estimation**|Jakub Gregorek et.al.|[2612.09212](http://arxiv.org/abs/2612.09212)|null|
+|**2026-12-04**|**RoomActor: Metric Human Motion from a Single Photograph and a Sentence**|Jingong Chen et.al.|[2612.08348](http://arxiv.org/abs/2612.08348)|null|
 |**2026-12-04**|**Rethinking Efficient Multi-view 3D Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies**|Xuefeng Jiang et.al.|[2612.07812](http://arxiv.org/abs/2612.07812)|null|
 |**2026-12-04**|**Towards a Procedural Gastrointestinal Tract Simulator for Surgical Autonomy**|Anmol Gupta et.al.|[2612.06937](http://arxiv.org/abs/2612.06937)|null|
 |**2026-12-04**|**Visual Autoregressive Modeling Through Online Multi-Scale Preference Optimization for Low-Level Image Perception**|Ziqi Zhou et.al.|[2612.06785](http://arxiv.org/abs/2612.06785)|null|
@@ -2944,7 +2951,7 @@ layout: default
 |**2026-12-02**|**4Sight: Feed-Forward 4D Reconstruction in the Dark**|Ruirui Lin et.al.|[2612.04715](http://arxiv.org/abs/2612.04715)|null|
 |**2026-12-02**|**Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation**|Yang Yi et.al.|[2612.04330](http://arxiv.org/abs/2612.04330)|null|
 |**2026-12-02**|**AdaVGGT: Self-Supervised Test-Time Adaptation of VGGT**|Yao Shan et.al.|[2612.03732](http://arxiv.org/abs/2612.03732)|null|
-|**2026-12-03**|**World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution**|Jianjie Fang et.al.|[2612.03472](http://arxiv.org/abs/2612.03472)|null|
+|**2026-12-05**|**World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution**|Jianjie Fang et.al.|[2612.03472](http://arxiv.org/abs/2612.03472)|null|
 |**2026-12-01**|**Investigating the Robustness of Multi-Model Driving Perception to a Joint Physical Patch**|Sergey Muravlev et.al.|[2612.02676](http://arxiv.org/abs/2612.02676)|null|
 |**2026-12-01**|**$\mathbf{D^4}$ : Dense Depth from Differential Defocus**|Tianao Li et.al.|[2612.02375](http://arxiv.org/abs/2612.02375)|null|
 |**2026-12-01**|**What and Where: Side-Decoupled Language-Image Pre-Training**|Jinghua Hou et.al.|[2612.02243](http://arxiv.org/abs/2612.02243)|null|
@@ -4335,6 +4342,17 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-07**|**Dual-Branch Adaptation of Geospatial Foundation Models for Satellite Image Time Series**|Jan Philipps et.al.|[2612.11516](http://arxiv.org/abs/2612.11516)|null|
+|**2026-12-07**|**Automated Evaluation Framework for Training Remote Sensing Foundation Models**|Shivangi Sarkar et.al.|[2612.11413](http://arxiv.org/abs/2612.11413)|null|
+|**2026-12-07**|**Just Point Transformers**|Peng-Shuai Wang et.al.|[2612.11389](http://arxiv.org/abs/2612.11389)|null|
+|**2026-12-07**|**MVC-EM: Adapting Semantic Segmentation for Multi-View Consistency via LiDAR Geometry and Cross-View Self-Training**|Zhijin Cao et.al.|[2612.11273](http://arxiv.org/abs/2612.11273)|null|
+|**2026-12-07**|**From Global to Dense Representational Convergence: Shared Semantic Geometry Simplifies Vision-Language Connection**|Giordano Cicchetti et.al.|[2612.10897](http://arxiv.org/abs/2612.10897)|null|
+|**2026-12-06**|**Self-Improving Agentic Data Generation**|Andrew Y. Guo et.al.|[2612.09394](http://arxiv.org/abs/2612.09394)|null|
+|**2026-12-05**|**Vision-based reinforcement learning framework for real-time control of extrusion-based bioprinting**|Usman Haider et.al.|[2612.09139](http://arxiv.org/abs/2612.09139)|null|
+|**2026-12-05**|**Transferable Base Learning with Class-generic Representations for Incremental Few-Shot Semantic Segmentation**|Sujun Sun et.al.|[2612.08551](http://arxiv.org/abs/2612.08551)|null|
+|**2026-12-05**|**Cross-View Predictive Uncertainty Alignment for Bird's-Eye-View Segmentation from Multi-Camera Images**|Tianhao Wang et.al.|[2612.08529](http://arxiv.org/abs/2612.08529)|null|
+|**2026-12-04**|**Semantic Segmentation Through Aligned Generation**|Francisco Caetano et.al.|[2612.08380](http://arxiv.org/abs/2612.08380)|null|
+|**2026-12-04**|**WireDiT: A Vertex-Slot Diffusion Transformer for 3D Wireframe Reconstruction**|Jan Skvrna et.al.|[2612.08223](http://arxiv.org/abs/2612.08223)|null|
 |**2026-12-04**|**UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes**|Yuchen Xie et.al.|[2612.07585](http://arxiv.org/abs/2612.07585)|null|
 |**2026-12-04**|**FlexPT: Learning Flexible Poin Transformers with FlexBuckets**|Qinghe Liu et.al.|[2612.07476](http://arxiv.org/abs/2612.07476)|null|
 |**2026-12-04**|**AffineUp: Rethinking Feature Upsampling through Supervision and Representation**|Yiming Ma et.al.|[2612.06770](http://arxiv.org/abs/2612.06770)|null|
