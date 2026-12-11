@@ -7,7 +7,7 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.10
+## Updated on 2026.12.11
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## SLAM
@@ -2934,6 +2934,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**MAGE: Metric Agentic Geometry Estimation using Accidental Rulers**|Guangzhao He et.al.|[2612.17342](http://arxiv.org/abs/2612.17342)|null|
+|**2026-12-10**|**UMT-DD: Reliability-Guided Heterogeneous Teacher Distillation for Nighttime Monocular Depth Estimation**|Mohan Zhang et.al.|[2612.16974](http://arxiv.org/abs/2612.16974)|null|
+|**2026-12-09**|**How a Small Pose Term Removes the Local Minima of Image-Based Visual Servoing: A Saddle-Node Analysis of Hybrid 2D/3D Control**|A. H. Abdul Hafez et.al.|[2612.15817](http://arxiv.org/abs/2612.15817)|null|
 |**2026-12-09**|**ContextDepth: Boosting Metric Depth Estimation via Richer Context**|Zeyu Xiao et.al.|[2612.15290](http://arxiv.org/abs/2612.15290)|null|
 |**2026-12-09**|**MIRA: Multimodal Interleaved Reasoning with Adaptive Visual Tokens**|Kuei-Chun Wang et.al.|[2612.15131](http://arxiv.org/abs/2612.15131)|**[link](https://github.com/KueiChun3748/MIRA-project-page)**|
 |**2026-12-09**|**RGB Anchors, Event Updates: High-Rate Streaming Metric Depth with Geometry Foundation Models**|Tianbo Liu et.al.|[2612.14208](http://arxiv.org/abs/2612.14208)|null|
@@ -4347,7 +4350,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-09**|**Scorer-Constrained Residual Feature Adaptation for LiDAR Out-of-Distribution Detection**|Yuxing Liu et.al.|[2612.15134](http://arxiv.org/abs/2612.15134)|null|
+|**2026-12-10**|**INSIGHTS: a High-Density, Multi-Metropolitan-Scale Aerial LiDAR Dataset for Transportation Digital Twins**|Jeffrey Liu et.al.|[2612.17098](http://arxiv.org/abs/2612.17098)|null|
+|**2026-12-10**|**Scorer-Constrained Residual Feature Adaptation for LiDAR Out-of-Distribution Detection**|Yuxing Liu et.al.|[2612.15134](http://arxiv.org/abs/2612.15134)|null|
 |**2026-12-09**|**Towards Safe Robotic Perception: A Black-Box Defense Against Typographic and Visual Jailbreak Attacks in LVLMs**|Ahmed Abdelnaby et.al.|[2612.14241](http://arxiv.org/abs/2612.14241)|null|
 |**2026-12-08**|**2D Gaussian Splatting for Semantic Segmentation via Discrete-to-Continuous Representation toward Boundary-Preserving Feature Upsampling**|Gaocheng Zhang et.al.|[2612.13794](http://arxiv.org/abs/2612.13794)|null|
 |**2026-12-08**|**CLIC: Closed-Loop Iterative Communications for Split Inference**|Reachna Kim et.al.|[2612.13387](http://arxiv.org/abs/2612.13387)|null|
