@@ -7,7 +7,7 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.11
+## Updated on 2026.12.12
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## SLAM
@@ -2935,7 +2935,7 @@ layout: default
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
 |**2026-12-10**|**MAGE: Metric Agentic Geometry Estimation using Accidental Rulers**|Guangzhao He et.al.|[2612.17342](http://arxiv.org/abs/2612.17342)|null|
-|**2026-12-10**|**UMT-DD: Reliability-Guided Heterogeneous Teacher Distillation for Nighttime Monocular Depth Estimation**|Mohan Zhang et.al.|[2612.16974](http://arxiv.org/abs/2612.16974)|null|
+|**2026-12-10**|**UMT-DD: Reliability-Guided Heterogeneous Teacher Distillation for Nighttime Monocular Depth Estimation**|Mohan Zhang et.al.|[2612.16974](http://arxiv.org/abs/2612.16974)|**[link](https://github.com/hankle139/UMT-DD)**|
 |**2026-12-09**|**How a Small Pose Term Removes the Local Minima of Image-Based Visual Servoing: A Saddle-Node Analysis of Hybrid 2D/3D Control**|A. H. Abdul Hafez et.al.|[2612.15817](http://arxiv.org/abs/2612.15817)|null|
 |**2026-12-09**|**ContextDepth: Boosting Metric Depth Estimation via Richer Context**|Zeyu Xiao et.al.|[2612.15290](http://arxiv.org/abs/2612.15290)|null|
 |**2026-12-09**|**MIRA: Multimodal Interleaved Reasoning with Adaptive Visual Tokens**|Kuei-Chun Wang et.al.|[2612.15131](http://arxiv.org/abs/2612.15131)|**[link](https://github.com/KueiChun3748/MIRA-project-page)**|
