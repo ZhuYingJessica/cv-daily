@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.12
+## Updated on 2026.12.13
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -22,7 +22,7 @@
 |**2026-12-10**|**UMT-DD: Reliability-Guided Heterogeneous Teacher Distillation for Nighttime Monocular Depth Estimation**|Mohan Zhang et.al.|[2612.16974](http://arxiv.org/abs/2612.16974)|**[link](https://github.com/hankle139/UMT-DD)**|
 |**2026-12-09**|**How a Small Pose Term Removes the Local Minima of Image-Based Visual Servoing: A Saddle-Node Analysis of Hybrid 2D/3D Control**|A. H. Abdul Hafez et.al.|[2612.15817](http://arxiv.org/abs/2612.15817)|null|
 |**2026-12-09**|**ContextDepth: Boosting Metric Depth Estimation via Richer Context**|Zeyu Xiao et.al.|[2612.15290](http://arxiv.org/abs/2612.15290)|null|
-|**2026-12-09**|**MIRA: Multimodal Interleaved Reasoning with Adaptive Visual Tokens**|Kuei-Chun Wang et.al.|[2612.15131](http://arxiv.org/abs/2612.15131)|**[link](https://github.com/KueiChun3748/MIRA-project-page)**|
+|**2026-12-09**|**MIRA: Multimodal Interleaved Reasoning with Adaptive Visual Tokens**|Kuei-Chun Wang et.al.|[2612.15131](http://arxiv.org/abs/2612.15131)|null|
 |**2026-12-09**|**RGB Anchors, Event Updates: High-Rate Streaming Metric Depth with Geometry Foundation Models**|Tianbo Liu et.al.|[2612.14208](http://arxiv.org/abs/2612.14208)|null|
 |**2026-12-08**|**RayMem: Ray-Indexed Memory for Consistent Video World Models**|Leyan Chen et.al.|[2612.13043](http://arxiv.org/abs/2612.13043)|null|
 |**2026-12-07**|**Defocus-Informed Monocular Metric Depth Estimation with a Large-Scale Light-Field Dataset**|Bhuvanesh Murali et.al.|[2612.12140](http://arxiv.org/abs/2612.12140)|null|
@@ -1430,7 +1430,7 @@
 |**2019-01-29**|**Monocular Depth Estimation: A Survey**|Amlaan Bhoi et.al.|[1901.09402](http://arxiv.org/abs/1901.09402)|null|
 |**2018-09-13**|**Monocular Depth Estimation by Learning from Heterogeneous Datasets**|Akhil Gurram et.al.|[1803.08018](http://arxiv.org/abs/1803.08018)|null|
 
-<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
 
 ## Semactic Segmentation
 
@@ -3995,7 +3995,7 @@
 |**2016-11-15**|**Improving Spatial Codification in Semantic Segmentation**|Carles Ventura et.al.|[1505.07409](http://arxiv.org/abs/1505.07409)|null|
 |**2013-11-15**|**A Study of Actor and Action Semantic Retention in Video Supervoxel Segmentation**|Chenliang Xu et.al.|[1311.3318](http://arxiv.org/abs/1311.3318)|null|
 
-<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
