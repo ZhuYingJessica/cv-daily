@@ -7,7 +7,7 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.13
+## Updated on 2026.12.14
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## SLAM
@@ -2934,6 +2934,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**AntiUAV3D: A Large-Scale Benchmark for Monocular 3D UAV Detection in the Wild**|Shuai Tang et.al.|[2612.18553](http://arxiv.org/abs/2612.18553)|null|
+|**2026-12-11**|**Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework**|Zarin Anjum Madhiha et.al.|[2612.18392](http://arxiv.org/abs/2612.18392)|null|
 |**2026-12-10**|**MAGE: Metric Agentic Geometry Estimation using Accidental Rulers**|Guangzhao He et.al.|[2612.17342](http://arxiv.org/abs/2612.17342)|null|
 |**2026-12-10**|**UMT-DD: Reliability-Guided Heterogeneous Teacher Distillation for Nighttime Monocular Depth Estimation**|Mohan Zhang et.al.|[2612.16974](http://arxiv.org/abs/2612.16974)|**[link](https://github.com/hankle139/UMT-DD)**|
 |**2026-12-09**|**How a Small Pose Term Removes the Local Minima of Image-Based Visual Servoing: A Saddle-Node Analysis of Hybrid 2D/3D Control**|A. H. Abdul Hafez et.al.|[2612.15817](http://arxiv.org/abs/2612.15817)|null|
@@ -2948,6 +2950,7 @@ layout: default
 |**2026-12-06**|**Discrete log-concavity: Integrability, half-space depth, and random polytopes**|Minas Pafis et.al.|[2612.09896](http://arxiv.org/abs/2612.09896)|null|
 |**2026-12-06**|**From Unified Scene Tokens to Adaptive Gaussians for Compact 3D Reconstruction and Understanding**|Renhe Zhang et.al.|[2612.09495](http://arxiv.org/abs/2612.09495)|null|
 |**2026-12-05**|**Geometry-Aware Token Reduction for Zero-Shot Monocular Depth Estimation**|Jakub Gregorek et.al.|[2612.09212](http://arxiv.org/abs/2612.09212)|null|
+|**2026-12-11**|**Harness4D: Closed-Loop 4D Perception, Physical Verification, and Interaction-Specific Refinement for Agentic Monocular Real2Sim**|Hao Lou et.al.|[2612.08678](http://arxiv.org/abs/2612.08678)|null|
 |**2026-12-04**|**RoomActor: Metric Human Motion from a Single Photograph and a Sentence**|Jingong Chen et.al.|[2612.08348](http://arxiv.org/abs/2612.08348)|null|
 |**2026-12-04**|**Rethinking Efficient Multi-view 3D Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies**|Xuefeng Jiang et.al.|[2612.07812](http://arxiv.org/abs/2612.07812)|null|
 |**2026-12-04**|**Towards a Procedural Gastrointestinal Tract Simulator for Surgical Autonomy**|Anmol Gupta et.al.|[2612.06937](http://arxiv.org/abs/2612.06937)|null|
@@ -4350,6 +4353,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**ZETA-NAV: Zero-Shot Traversability-Aware Navigation for Uncertain Off-Road Environments**|Karthik Nambiar et.al.|[2612.18174](http://arxiv.org/abs/2612.18174)|null|
+|**2026-12-11**|**Look Again: Interactive Gaussian Scene Segmentation with Agent-Guided Correction**|Wentao Sun et.al.|[2612.17945](http://arxiv.org/abs/2612.17945)|null|
 |**2026-12-10**|**INSIGHTS: a High-Density, Multi-Metropolitan-Scale Aerial LiDAR Dataset for Transportation Digital Twins**|Jeffrey Liu et.al.|[2612.17098](http://arxiv.org/abs/2612.17098)|null|
 |**2026-12-10**|**Scorer-Constrained Residual Feature Adaptation for LiDAR Out-of-Distribution Detection**|Yuxing Liu et.al.|[2612.15134](http://arxiv.org/abs/2612.15134)|null|
 |**2026-12-09**|**Towards Safe Robotic Perception: A Black-Box Defense Against Typographic and Visual Jailbreak Attacks in LVLMs**|Ahmed Abdelnaby et.al.|[2612.14241](http://arxiv.org/abs/2612.14241)|null|
@@ -4358,7 +4363,7 @@ layout: default
 |**2026-12-08**|**Alters: Unifying Remote Sensing Generation and Dense Prediction via Image Editing**|Ziyu Zhou et.al.|[2612.12872](http://arxiv.org/abs/2612.12872)|null|
 |**2026-12-07**|**Dual-Branch Adaptation of Geospatial Foundation Models for Satellite Image Time Series**|Jan Philipps et.al.|[2612.11516](http://arxiv.org/abs/2612.11516)|null|
 |**2026-12-07**|**Automated Evaluation Framework for Training Remote Sensing Foundation Models**|Shivangi Sarkar et.al.|[2612.11413](http://arxiv.org/abs/2612.11413)|null|
-|**2026-12-07**|**Just Point Transformers**|Peng-Shuai Wang et.al.|[2612.11389](http://arxiv.org/abs/2612.11389)|null|
+|**2026-12-11**|**Just Point Transformers**|Peng-Shuai Wang et.al.|[2612.11389](http://arxiv.org/abs/2612.11389)|null|
 |**2026-12-07**|**MVC-EM: Adapting Semantic Segmentation for Multi-View Consistency via LiDAR Geometry and Cross-View Self-Training**|Zhijin Cao et.al.|[2612.11273](http://arxiv.org/abs/2612.11273)|null|
 |**2026-12-07**|**From Global to Dense Representational Convergence: Shared Semantic Geometry Simplifies Vision-Language Connection**|Giordano Cicchetti et.al.|[2612.10897](http://arxiv.org/abs/2612.10897)|null|
 |**2026-12-06**|**Self-Improving Agentic Data Generation**|Andrew Y. Guo et.al.|[2612.09394](http://arxiv.org/abs/2612.09394)|null|
