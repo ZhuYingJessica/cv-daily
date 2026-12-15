@@ -7,7 +7,7 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.14
+## Updated on 2026.12.15
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## SLAM
@@ -2934,10 +2934,17 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**VGGM-Nexus: Unified Visual Geometry-Grounded Model**|Chen Zhao et.al.|[2612.22103](http://arxiv.org/abs/2612.22103)|null|
+|**2026-12-14**|**ADEPT: Robust Generative Depth Estimation from Any Depth Prompt**|Kun Wang et.al.|[2612.21774](http://arxiv.org/abs/2612.21774)|null|
+|**2026-12-14**|**OS-Omni: Optimal Selection of Geometric Features for Unsupervised Omnidirectional Stereo Matching**|Jaemyeong Lee et.al.|[2612.21741](http://arxiv.org/abs/2612.21741)|null|
+|**2026-12-13**|**StereoHOI: Metric 3D Hand-Object Interaction Recovery from Egocentric Stereo Videos**|Qiwei Wang et.al.|[2612.21135](http://arxiv.org/abs/2612.21135)|**[link](https://github.com/eacsai/StereoHOI-page)**|
+|**2026-12-13**|**GeoBanana: Unified Generative Learning for Remote Sensing Perception**|Ruizhe Ou et.al.|[2612.20380](http://arxiv.org/abs/2612.20380)|null|
+|**2026-12-12**|**Parallax: Monocular Depth Estimation with Decoder-Conditioned Scale-Space Detail Attention**|Lovejeet Matharu et.al.|[2612.20247](http://arxiv.org/abs/2612.20247)|null|
+|**2026-12-11**|**Mean-Field Variational Training of Bayesian Convolutional Neural Networks**|Ahmed Sid-Ali et.al.|[2612.19337](http://arxiv.org/abs/2612.19337)|null|
 |**2026-12-11**|**AntiUAV3D: A Large-Scale Benchmark for Monocular 3D UAV Detection in the Wild**|Shuai Tang et.al.|[2612.18553](http://arxiv.org/abs/2612.18553)|null|
 |**2026-12-11**|**Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework**|Zarin Anjum Madhiha et.al.|[2612.18392](http://arxiv.org/abs/2612.18392)|null|
 |**2026-12-10**|**MAGE: Metric Agentic Geometry Estimation using Accidental Rulers**|Guangzhao He et.al.|[2612.17342](http://arxiv.org/abs/2612.17342)|null|
-|**2026-12-10**|**UMT-DD: Reliability-Guided Heterogeneous Teacher Distillation for Nighttime Monocular Depth Estimation**|Mohan Zhang et.al.|[2612.16974](http://arxiv.org/abs/2612.16974)|**[link](https://github.com/hankle139/UMT-DD)**|
+|**2026-12-10**|**UMT-DD: Reliability-Guided Heterogeneous Teacher Distillation for Nighttime Monocular Depth Estimation**|Mohan Zhang et.al.|[2612.16974](http://arxiv.org/abs/2612.16974)|null|
 |**2026-12-09**|**How a Small Pose Term Removes the Local Minima of Image-Based Visual Servoing: A Saddle-Node Analysis of Hybrid 2D/3D Control**|A. H. Abdul Hafez et.al.|[2612.15817](http://arxiv.org/abs/2612.15817)|null|
 |**2026-12-09**|**ContextDepth: Boosting Metric Depth Estimation via Richer Context**|Zeyu Xiao et.al.|[2612.15290](http://arxiv.org/abs/2612.15290)|null|
 |**2026-12-09**|**MIRA: Multimodal Interleaved Reasoning with Adaptive Visual Tokens**|Kuei-Chun Wang et.al.|[2612.15131](http://arxiv.org/abs/2612.15131)|null|
@@ -4353,6 +4360,12 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**CollaSpace: Consistency-Aware Space Collaboration for Contrastive Semi-Supervised Medical Image Segmentation**|Qianying Liu et.al.|[2612.22630](http://arxiv.org/abs/2612.22630)|null|
+|**2026-12-14**|**GDGFE: Joint Spatial Channel Feature Enhancement for Point Clouds via Geometry Guided Cross Group Interaction**|Ge Zhang et.al.|[2612.22416](http://arxiv.org/abs/2612.22416)|null|
+|**2026-12-13**|**SC-ViT: Semantic Contrast Vision Transformer for Scene Recognition**|Jiahui Niu et.al.|[2612.20714](http://arxiv.org/abs/2612.20714)|null|
+|**2026-12-13**|**GeoBanana: Unified Generative Learning for Remote Sensing Perception**|Ruizhe Ou et.al.|[2612.20380](http://arxiv.org/abs/2612.20380)|null|
+|**2026-12-12**|**Curriculum label distribution learning for imbalanced medical image segmentation**|Xiangyu Li et.al.|[2612.20241](http://arxiv.org/abs/2612.20241)|null|
+|**2026-12-12**|**LapDiGS: Real-Time Anatomy-Consistent Laparoscopic Simulation via Video Diffusion and Relightable Gaussian Splatting**|Xuanwei Chang et.al.|[2612.19636](http://arxiv.org/abs/2612.19636)|null|
 |**2026-12-11**|**ZETA-NAV: Zero-Shot Traversability-Aware Navigation for Uncertain Off-Road Environments**|Karthik Nambiar et.al.|[2612.18174](http://arxiv.org/abs/2612.18174)|null|
 |**2026-12-11**|**Look Again: Interactive Gaussian Scene Segmentation with Agent-Guided Correction**|Wentao Sun et.al.|[2612.17945](http://arxiv.org/abs/2612.17945)|null|
 |**2026-12-10**|**INSIGHTS: a High-Density, Multi-Metropolitan-Scale Aerial LiDAR Dataset for Transportation Digital Twins**|Jeffrey Liu et.al.|[2612.17098](http://arxiv.org/abs/2612.17098)|null|
@@ -4373,7 +4386,7 @@ layout: default
 |**2026-12-04**|**Semantic Segmentation Through Aligned Generation**|Francisco Caetano et.al.|[2612.08380](http://arxiv.org/abs/2612.08380)|null|
 |**2026-12-04**|**WireDiT: A Vertex-Slot Diffusion Transformer for 3D Wireframe Reconstruction**|Jan Skvrna et.al.|[2612.08223](http://arxiv.org/abs/2612.08223)|null|
 |**2026-12-04**|**UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes**|Yuchen Xie et.al.|[2612.07585](http://arxiv.org/abs/2612.07585)|null|
-|**2026-12-04**|**FlexPT: Learning Flexible Poin Transformers with FlexBuckets**|Qinghe Liu et.al.|[2612.07476](http://arxiv.org/abs/2612.07476)|null|
+|**2026-12-14**|**FlexPT: Learning Flexible Point Transformers with FlexBuckets**|Qinghe Liu et.al.|[2612.07476](http://arxiv.org/abs/2612.07476)|null|
 |**2026-12-04**|**AffineUp: Rethinking Feature Upsampling through Supervision and Representation**|Yiming Ma et.al.|[2612.06770](http://arxiv.org/abs/2612.06770)|null|
 |**2026-12-04**|**SAKI: Semantic-Aware Mask Distillation for Open-Vocabulary Dense Perception**|Ruosen Liao et.al.|[2612.06766](http://arxiv.org/abs/2612.06766)|null|
 |**2026-12-04**|**PhyMulti3D: Physics-Guided Multimodal 3D Reconstruction via Explicit Radar-Camera Geometric Association**|Chi-Shiang Gau et.al.|[2612.06674](http://arxiv.org/abs/2612.06674)|null|
