@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.15
+## Updated on 2026.12.16
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -18,13 +18,16 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-15**|**MapSplat: Feed-Forward Geometry Beyond Visible Surfaces**|Mehar Khurana et.al.|[2612.25145](http://arxiv.org/abs/2612.25145)|null|
+|**2026-12-15**|**IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing**|Yidong Huang et.al.|[2612.25016](http://arxiv.org/abs/2612.25016)|null|
+|**2026-12-15**|**Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video**|Pingxin Ku et.al.|[2612.24835](http://arxiv.org/abs/2612.24835)|null|
 |**2026-12-14**|**VGGM-Nexus: Unified Visual Geometry-Grounded Model**|Chen Zhao et.al.|[2612.22103](http://arxiv.org/abs/2612.22103)|null|
 |**2026-12-14**|**ADEPT: Robust Generative Depth Estimation from Any Depth Prompt**|Kun Wang et.al.|[2612.21774](http://arxiv.org/abs/2612.21774)|null|
 |**2026-12-14**|**OS-Omni: Optimal Selection of Geometric Features for Unsupervised Omnidirectional Stereo Matching**|Jaemyeong Lee et.al.|[2612.21741](http://arxiv.org/abs/2612.21741)|null|
-|**2026-12-13**|**StereoHOI: Metric 3D Hand-Object Interaction Recovery from Egocentric Stereo Videos**|Qiwei Wang et.al.|[2612.21135](http://arxiv.org/abs/2612.21135)|**[link](https://github.com/eacsai/StereoHOI-page)**|
+|**2026-12-13**|**StereoHOI: Metric 3D Hand-Object Interaction Recovery from Egocentric Stereo Videos**|Qiwei Wang et.al.|[2612.21135](http://arxiv.org/abs/2612.21135)|null|
 |**2026-12-13**|**GeoBanana: Unified Generative Learning for Remote Sensing Perception**|Ruizhe Ou et.al.|[2612.20380](http://arxiv.org/abs/2612.20380)|null|
 |**2026-12-12**|**Parallax: Monocular Depth Estimation with Decoder-Conditioned Scale-Space Detail Attention**|Lovejeet Matharu et.al.|[2612.20247](http://arxiv.org/abs/2612.20247)|null|
-|**2026-12-11**|**Mean-Field Variational Training of Bayesian Convolutional Neural Networks**|Ahmed Sid-Ali et.al.|[2612.19337](http://arxiv.org/abs/2612.19337)|null|
+|**2026-12-15**|**Mean-Field Variational Training of Bayesian Convolutional Neural Networks**|Ahmed Sid-Ali et.al.|[2612.19337](http://arxiv.org/abs/2612.19337)|null|
 |**2026-12-11**|**AntiUAV3D: A Large-Scale Benchmark for Monocular 3D UAV Detection in the Wild**|Shuai Tang et.al.|[2612.18553](http://arxiv.org/abs/2612.18553)|null|
 |**2026-12-11**|**Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework**|Zarin Anjum Madhiha et.al.|[2612.18392](http://arxiv.org/abs/2612.18392)|null|
 |**2026-12-10**|**MAGE: Metric Agentic Geometry Estimation using Accidental Rulers**|Guangzhao He et.al.|[2612.17342](http://arxiv.org/abs/2612.17342)|null|
@@ -1440,12 +1443,19 @@
 |**2019-01-29**|**Monocular Depth Estimation: A Survey**|Amlaan Bhoi et.al.|[1901.09402](http://arxiv.org/abs/1901.09402)|null|
 |**2018-09-13**|**Monocular Depth Estimation by Learning from Heterogeneous Datasets**|Akhil Gurram et.al.|[1803.08018](http://arxiv.org/abs/1803.08018)|null|
 
-<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
 
 ## Semactic Segmentation
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-15**|**ENGRAM: Associative Recall for Prolonged Test-Time Adaptation**|Dwarikanath Mahapatra et.al.|[2612.24945](http://arxiv.org/abs/2612.24945)|null|
+|**2026-12-15**|**MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series**|Gatien Chenu et.al.|[2612.24898](http://arxiv.org/abs/2612.24898)|null|
+|**2026-12-15**|**Navigating Experts, Merging Online: LoRA Retrieval and Fusion for Continual Adaptation in Semantic Segmentation**|Michele Antonazzi et.al.|[2612.24711](http://arxiv.org/abs/2612.24711)|null|
+|**2026-12-15**|**Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models**|Filip Wolf et.al.|[2612.24482](http://arxiv.org/abs/2612.24482)|null|
+|**2026-12-15**|**ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote Sensing Scene Segmentation**|Ziyi Wang et.al.|[2612.24190](http://arxiv.org/abs/2612.24190)|null|
+|**2026-12-15**|**What Validation Misses: Evaluating Low-Rank Adaptation of DINOv2 for Aerial Semantic Segmentation**|Amirmohammad Montazeri et.al.|[2612.24184](http://arxiv.org/abs/2612.24184)|null|
+|**2026-12-15**|**GeoCooker: Gain-Aware Recipe Search for Remote Sensing Vision Models**|Jin Bai et.al.|[2612.23801](http://arxiv.org/abs/2612.23801)|null|
 |**2026-12-14**|**CollaSpace: Consistency-Aware Space Collaboration for Contrastive Semi-Supervised Medical Image Segmentation**|Qianying Liu et.al.|[2612.22630](http://arxiv.org/abs/2612.22630)|null|
 |**2026-12-14**|**GDGFE: Joint Spatial Channel Feature Enhancement for Point Clouds via Geometry Guided Cross Group Interaction**|Ge Zhang et.al.|[2612.22416](http://arxiv.org/abs/2612.22416)|null|
 |**2026-12-13**|**SC-ViT: Semantic Contrast Vision Transformer for Scene Recognition**|Jiahui Niu et.al.|[2612.20714](http://arxiv.org/abs/2612.20714)|null|
@@ -1465,7 +1475,7 @@
 |**2026-12-11**|**Just Point Transformers**|Peng-Shuai Wang et.al.|[2612.11389](http://arxiv.org/abs/2612.11389)|null|
 |**2026-12-07**|**MVC-EM: Adapting Semantic Segmentation for Multi-View Consistency via LiDAR Geometry and Cross-View Self-Training**|Zhijin Cao et.al.|[2612.11273](http://arxiv.org/abs/2612.11273)|null|
 |**2026-12-07**|**From Global to Dense Representational Convergence: Shared Semantic Geometry Simplifies Vision-Language Connection**|Giordano Cicchetti et.al.|[2612.10897](http://arxiv.org/abs/2612.10897)|null|
-|**2026-12-06**|**Self-Improving Agentic Data Generation**|Andrew Y. Guo et.al.|[2612.09394](http://arxiv.org/abs/2612.09394)|null|
+|**2026-12-15**|**Self-Improving Agentic Data Generation**|Andrew Y. Guo et.al.|[2612.09394](http://arxiv.org/abs/2612.09394)|null|
 |**2026-12-05**|**Vision-based reinforcement learning framework for real-time control of extrusion-based bioprinting**|Usman Haider et.al.|[2612.09139](http://arxiv.org/abs/2612.09139)|null|
 |**2026-12-05**|**Transferable Base Learning with Class-generic Representations for Incremental Few-Shot Semantic Segmentation**|Sujun Sun et.al.|[2612.08551](http://arxiv.org/abs/2612.08551)|null|
 |**2026-12-05**|**Cross-View Predictive Uncertainty Alignment for Bird's-Eye-View Segmentation from Multi-Camera Images**|Tianhao Wang et.al.|[2612.08529](http://arxiv.org/abs/2612.08529)|null|
@@ -4013,7 +4023,7 @@
 |**2016-11-15**|**Improving Spatial Codification in Semantic Segmentation**|Carles Ventura et.al.|[1505.07409](http://arxiv.org/abs/1505.07409)|null|
 |**2013-11-15**|**A Study of Actor and Action Semantic Retention in Video Supervoxel Segmentation**|Chenliang Xu et.al.|[1311.3318](http://arxiv.org/abs/1311.3318)|null|
 
-<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
