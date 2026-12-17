@@ -7,7 +7,7 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.16
+## Updated on 2026.12.17
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## SLAM
@@ -2934,6 +2934,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**Beyond Token Counts: Efficient Video Encoding Across Tasks**|Michael Dorkenwald et.al.|[2612.26345](http://arxiv.org/abs/2612.26345)|null|
+|**2026-12-16**|**SPECTRA: A Stereo Event Camera Driving Dataset for Multimodal Perception**|Jihed Dachraoui et.al.|[2612.26043](http://arxiv.org/abs/2612.26043)|null|
 |**2026-12-15**|**MapSplat: Feed-Forward Geometry Beyond Visible Surfaces**|Mehar Khurana et.al.|[2612.25145](http://arxiv.org/abs/2612.25145)|null|
 |**2026-12-15**|**IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing**|Yidong Huang et.al.|[2612.25016](http://arxiv.org/abs/2612.25016)|null|
 |**2026-12-15**|**Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video**|Pingxin Ku et.al.|[2612.24835](http://arxiv.org/abs/2612.24835)|null|
@@ -4363,6 +4365,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**SegFactuals: Formalising and Generating Counterfactual Explanations for Semantic Segmentation**|Nikolai Röhrich et.al.|[2612.25396](http://arxiv.org/abs/2612.25396)|null|
 |**2026-12-15**|**ENGRAM: Associative Recall for Prolonged Test-Time Adaptation**|Dwarikanath Mahapatra et.al.|[2612.24945](http://arxiv.org/abs/2612.24945)|null|
 |**2026-12-15**|**MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series**|Gatien Chenu et.al.|[2612.24898](http://arxiv.org/abs/2612.24898)|null|
 |**2026-12-15**|**Navigating Experts, Merging Online: LoRA Retrieval and Fusion for Continual Adaptation in Semantic Segmentation**|Michele Antonazzi et.al.|[2612.24711](http://arxiv.org/abs/2612.24711)|null|

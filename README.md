@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.16
+## Updated on 2026.12.17
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -18,6 +18,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-16**|**Beyond Token Counts: Efficient Video Encoding Across Tasks**|Michael Dorkenwald et.al.|[2612.26345](http://arxiv.org/abs/2612.26345)|null|
+|**2026-12-16**|**SPECTRA: A Stereo Event Camera Driving Dataset for Multimodal Perception**|Jihed Dachraoui et.al.|[2612.26043](http://arxiv.org/abs/2612.26043)|null|
 |**2026-12-15**|**MapSplat: Feed-Forward Geometry Beyond Visible Surfaces**|Mehar Khurana et.al.|[2612.25145](http://arxiv.org/abs/2612.25145)|null|
 |**2026-12-15**|**IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing**|Yidong Huang et.al.|[2612.25016](http://arxiv.org/abs/2612.25016)|null|
 |**2026-12-15**|**Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video**|Pingxin Ku et.al.|[2612.24835](http://arxiv.org/abs/2612.24835)|null|
@@ -1443,12 +1445,13 @@
 |**2019-01-29**|**Monocular Depth Estimation: A Survey**|Amlaan Bhoi et.al.|[1901.09402](http://arxiv.org/abs/1901.09402)|null|
 |**2018-09-13**|**Monocular Depth Estimation by Learning from Heterogeneous Datasets**|Akhil Gurram et.al.|[1803.08018](http://arxiv.org/abs/1803.08018)|null|
 
-<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
 
 ## Semactic Segmentation
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-15**|**SegFactuals: Formalising and Generating Counterfactual Explanations for Semantic Segmentation**|Nikolai Röhrich et.al.|[2612.25396](http://arxiv.org/abs/2612.25396)|null|
 |**2026-12-15**|**ENGRAM: Associative Recall for Prolonged Test-Time Adaptation**|Dwarikanath Mahapatra et.al.|[2612.24945](http://arxiv.org/abs/2612.24945)|null|
 |**2026-12-15**|**MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series**|Gatien Chenu et.al.|[2612.24898](http://arxiv.org/abs/2612.24898)|null|
 |**2026-12-15**|**Navigating Experts, Merging Online: LoRA Retrieval and Fusion for Continual Adaptation in Semantic Segmentation**|Michele Antonazzi et.al.|[2612.24711](http://arxiv.org/abs/2612.24711)|null|
@@ -4023,7 +4026,7 @@
 |**2016-11-15**|**Improving Spatial Codification in Semantic Segmentation**|Carles Ventura et.al.|[1505.07409](http://arxiv.org/abs/1505.07409)|null|
 |**2013-11-15**|**A Study of Actor and Action Semantic Retention in Video Supervoxel Segmentation**|Chenliang Xu et.al.|[1311.3318](http://arxiv.org/abs/1311.3318)|null|
 
-<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
