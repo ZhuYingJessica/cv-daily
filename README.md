@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.17
+## Updated on 2026.12.18
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -18,6 +18,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-17**|**PanoViT: Applying Spherical Geometry to Vision Transformers for Efficient 360° Panoramic Understanding**|Eunji Chon et.al.|[2612.27824](http://arxiv.org/abs/2612.27824)|null|
+|**2026-12-16**|**RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis**|Tao Wang et.al.|[2612.26485](http://arxiv.org/abs/2612.26485)|null|
 |**2026-12-16**|**Beyond Token Counts: Efficient Video Encoding Across Tasks**|Michael Dorkenwald et.al.|[2612.26345](http://arxiv.org/abs/2612.26345)|null|
 |**2026-12-16**|**SPECTRA: A Stereo Event Camera Driving Dataset for Multimodal Perception**|Jihed Dachraoui et.al.|[2612.26043](http://arxiv.org/abs/2612.26043)|null|
 |**2026-12-15**|**MapSplat: Feed-Forward Geometry Beyond Visible Surfaces**|Mehar Khurana et.al.|[2612.25145](http://arxiv.org/abs/2612.25145)|null|
@@ -1445,12 +1447,16 @@
 |**2019-01-29**|**Monocular Depth Estimation: A Survey**|Amlaan Bhoi et.al.|[1901.09402](http://arxiv.org/abs/1901.09402)|null|
 |**2018-09-13**|**Monocular Depth Estimation by Learning from Heterogeneous Datasets**|Akhil Gurram et.al.|[1803.08018](http://arxiv.org/abs/1803.08018)|null|
 
-<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
 
 ## Semactic Segmentation
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-17**|**PanoViT: Applying Spherical Geometry to Vision Transformers for Efficient 360° Panoramic Understanding**|Eunji Chon et.al.|[2612.27824](http://arxiv.org/abs/2612.27824)|null|
+|**2026-12-16**|**FeatMode: Conditional Distillation of Visual Representations**|Olaf Dünkel et.al.|[2612.26988](http://arxiv.org/abs/2612.26988)|null|
+|**2026-12-16**|**Joint Image and Segmentation Mask Generation via Layout-Conditioned Diffusion Transformers for Low-Data Segmentation Dataset Augmentation**|Alex Senden et.al.|[2612.26806](http://arxiv.org/abs/2612.26806)|null|
+|**2026-12-16**|**CoFields: Learning Continuous Co-Membership Fields for 3D Instance Segmentation**|Hongjung Lee et.al.|[2612.26390](http://arxiv.org/abs/2612.26390)|null|
 |**2026-12-15**|**SegFactuals: Formalising and Generating Counterfactual Explanations for Semantic Segmentation**|Nikolai Röhrich et.al.|[2612.25396](http://arxiv.org/abs/2612.25396)|null|
 |**2026-12-15**|**ENGRAM: Associative Recall for Prolonged Test-Time Adaptation**|Dwarikanath Mahapatra et.al.|[2612.24945](http://arxiv.org/abs/2612.24945)|null|
 |**2026-12-15**|**MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series**|Gatien Chenu et.al.|[2612.24898](http://arxiv.org/abs/2612.24898)|null|
@@ -4026,7 +4032,7 @@
 |**2016-11-15**|**Improving Spatial Codification in Semantic Segmentation**|Carles Ventura et.al.|[1505.07409](http://arxiv.org/abs/1505.07409)|null|
 |**2013-11-15**|**A Study of Actor and Action Semantic Retention in Video Supervoxel Segmentation**|Chenliang Xu et.al.|[1311.3318](http://arxiv.org/abs/1311.3318)|null|
 
-<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
