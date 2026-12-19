@@ -7,7 +7,7 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.18
+## Updated on 2026.12.19
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## SLAM
@@ -2934,6 +2934,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching**|Israel Ben David et.al.|[2612.29130](http://arxiv.org/abs/2612.29130)|null|
+|**2026-12-17**|**A physically motivated layered-interface model for mapping alpine snowpack stratigraphy using SAR tomography**|Luca Mantuanoa et.al.|[2612.28392](http://arxiv.org/abs/2612.28392)|null|
+|**2026-12-17**|**Privacy-Preserving Token Adaptation for Geometric Foundation Models**|Yunpeng Zhou et.al.|[2612.28099](http://arxiv.org/abs/2612.28099)|null|
 |**2026-12-17**|**PanoViT: Applying Spherical Geometry to Vision Transformers for Efficient 360° Panoramic Understanding**|Eunji Chon et.al.|[2612.27824](http://arxiv.org/abs/2612.27824)|null|
 |**2026-12-16**|**RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis**|Tao Wang et.al.|[2612.26485](http://arxiv.org/abs/2612.26485)|null|
 |**2026-12-16**|**Beyond Token Counts: Efficient Video Encoding Across Tasks**|Michael Dorkenwald et.al.|[2612.26345](http://arxiv.org/abs/2612.26345)|null|
@@ -4367,6 +4370,10 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**Region-of-Interest Warping for Efficient Semantic Segmentation of Driving Scenes**|Timo Bartels et.al.|[2612.28637](http://arxiv.org/abs/2612.28637)|null|
+|**2026-12-17**|**Accurate Structural Parameter Measurement of Railway Catenary Cantilever Devices via 3-D Point-Cloud Segmentation and Axis Refinement**|Yongkang Pi et.al.|[2612.28440](http://arxiv.org/abs/2612.28440)|null|
+|**2026-12-17**|**Surface Position Estimation and Three-Dimensional Shape Reconstruction from Interference Fringe Images Using Deep Learning**|Yoshiki Kuronuma et.al.|[2612.28306](http://arxiv.org/abs/2612.28306)|null|
+|**2026-12-17**|**TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes**|Shuo Jin et.al.|[2612.28023](http://arxiv.org/abs/2612.28023)|null|
 |**2026-12-17**|**PanoViT: Applying Spherical Geometry to Vision Transformers for Efficient 360° Panoramic Understanding**|Eunji Chon et.al.|[2612.27824](http://arxiv.org/abs/2612.27824)|null|
 |**2026-12-16**|**FeatMode: Conditional Distillation of Visual Representations**|Olaf Dünkel et.al.|[2612.26988](http://arxiv.org/abs/2612.26988)|null|
 |**2026-12-16**|**Joint Image and Segmentation Mask Generation via Layout-Conditioned Diffusion Transformers for Low-Data Segmentation Dataset Augmentation**|Alex Senden et.al.|[2612.26806](http://arxiv.org/abs/2612.26806)|null|
