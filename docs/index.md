@@ -7,7 +7,7 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.20
+## Updated on 2026.12.21
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## SLAM
@@ -2934,6 +2934,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-18**|**C4RT: Complete 4D Reconstruction and Tracking, No Surface Left Behind**|Tuan Duc Ngo et.al.|[2612.29812](http://arxiv.org/abs/2612.29812)|null|
 |**2026-12-17**|**StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching**|Israel Ben David et.al.|[2612.29130](http://arxiv.org/abs/2612.29130)|null|
 |**2026-12-17**|**A physically motivated layered-interface model for mapping alpine snowpack stratigraphy using SAR tomography**|Luca Mantuanoa et.al.|[2612.28392](http://arxiv.org/abs/2612.28392)|null|
 |**2026-12-17**|**Privacy-Preserving Token Adaptation for Geometric Foundation Models**|Yunpeng Zhou et.al.|[2612.28099](http://arxiv.org/abs/2612.28099)|null|
@@ -4370,6 +4371,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-18**|**Multimodal Fusion on the Boolean Lattice: From Local Context Dependence to Global Higher-Order Interactions**|Yiwei Qu et.al.|[2612.29940](http://arxiv.org/abs/2612.29940)|null|
+|**2026-12-18**|**ViRaD: Learning 4D Radar Semantics from Vision Foundation Model with Geometric Consistency**|Samuel Harding et.al.|[2612.29900](http://arxiv.org/abs/2612.29900)|null|
 |**2026-12-17**|**Region-of-Interest Warping for Efficient Semantic Segmentation of Driving Scenes**|Timo Bartels et.al.|[2612.28637](http://arxiv.org/abs/2612.28637)|null|
 |**2026-12-17**|**Accurate Structural Parameter Measurement of Railway Catenary Cantilever Devices via 3-D Point-Cloud Segmentation and Axis Refinement**|Yongkang Pi et.al.|[2612.28440](http://arxiv.org/abs/2612.28440)|null|
 |**2026-12-17**|**Surface Position Estimation and Three-Dimensional Shape Reconstruction from Interference Fringe Images Using Deep Learning**|Yoshiki Kuronuma et.al.|[2612.28306](http://arxiv.org/abs/2612.28306)|null|
@@ -4384,7 +4387,7 @@ layout: default
 |**2026-12-15**|**Navigating Experts, Merging Online: LoRA Retrieval and Fusion for Continual Adaptation in Semantic Segmentation**|Michele Antonazzi et.al.|[2612.24711](http://arxiv.org/abs/2612.24711)|null|
 |**2026-12-15**|**Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models**|Filip Wolf et.al.|[2612.24482](http://arxiv.org/abs/2612.24482)|null|
 |**2026-12-15**|**ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote Sensing Scene Segmentation**|Ziyi Wang et.al.|[2612.24190](http://arxiv.org/abs/2612.24190)|null|
-|**2026-12-15**|**What Validation Misses: Evaluating Low-Rank Adaptation of DINOv2 for Aerial Semantic Segmentation**|Amirmohammad Montazeri et.al.|[2612.24184](http://arxiv.org/abs/2612.24184)|null|
+|**2026-12-18**|**What Validation Misses: Evaluating Low-Rank Adaptation of DINOv2 for Aerial Semantic Segmentation**|Amirmohammad Montazeri et.al.|[2612.24184](http://arxiv.org/abs/2612.24184)|null|
 |**2026-12-15**|**GeoCooker: Gain-Aware Recipe Search for Remote Sensing Vision Models**|Jin Bai et.al.|[2612.23801](http://arxiv.org/abs/2612.23801)|null|
 |**2026-12-14**|**CollaSpace: Consistency-Aware Space Collaboration for Contrastive Semi-Supervised Medical Image Segmentation**|Qianying Liu et.al.|[2612.22630](http://arxiv.org/abs/2612.22630)|null|
 |**2026-12-14**|**GDGFE: Joint Spatial Channel Feature Enhancement for Point Clouds via Geometry Guided Cross Group Interaction**|Ge Zhang et.al.|[2612.22416](http://arxiv.org/abs/2612.22416)|null|
