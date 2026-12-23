@@ -7,7 +7,7 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.22
+## Updated on 2026.12.23
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## SLAM
@@ -2934,6 +2934,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**Geo-Omni: Global Context-Awareness for Geometrically Consistent Omnidirectional Stereo Matching**|Yuzhou Wang et.al.|[2612.36254](http://arxiv.org/abs/2612.36254)|null|
+|**2026-12-21**|**HistGeo-SLAM: Reliable Historical Geometry Fusion for Underwater Gaussian Splatting SLAM**|Xuanwei An et.al.|[2612.34292](http://arxiv.org/abs/2612.34292)|null|
+|**2026-12-21**|**DriveCache: On-Board Compute Caching for Scalable Vehicular Edge Computing Networks**|Suvarthi Sarkar et.al.|[2612.34149](http://arxiv.org/abs/2612.34149)|null|
 |**2026-12-19**|**Seeing Through in Order: Multi-Layer Depth Estimation with Explicit Layer Existence and Raw-Depth Supervision**|Zihao Wang et.al.|[2612.32322](http://arxiv.org/abs/2612.32322)|null|
 |**2026-12-18**|**TTT-360: Geometry-Guided Test-Time Training for Zero-Shot Panoramic Depth Estimation**|Jiayi Yuan et.al.|[2612.30232](http://arxiv.org/abs/2612.30232)|null|
 |**2026-12-18**|**SHARP: Stealthy Adversarial Road Patch Attack on Monocular Depth Estimation**|Jiyoon Kim et.al.|[2612.30118](http://arxiv.org/abs/2612.30118)|null|
@@ -4374,6 +4377,11 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**CMM-Adapter: Cross-Modal Mixture of Adapters for RGB-X Semantic Segmentation**|Jinpeng Chen et.al.|[2612.36613](http://arxiv.org/abs/2612.36613)|null|
+|**2026-12-22**|**Distributional Residual Adaptation for Open-Vocabulary Segmentation**|Jianhua Yang et.al.|[2612.36204](http://arxiv.org/abs/2612.36204)|null|
+|**2026-12-21**|**TopoRadar: Learning Persistent Topological Structure for Multi-View Radar Semantic Segmentation**|Ali Zia et.al.|[2612.34784](http://arxiv.org/abs/2612.34784)|null|
+|**2026-12-21**|**Each Camera Teaches the Other: Cross-Sensor Feature Prediction for Semi-Supervised Visible-Infrared Perception**|Prashant Pandey et.al.|[2612.34564](http://arxiv.org/abs/2612.34564)|null|
+|**2026-12-21**|**Unifying Training-Free Underwater Open-Vocabulary Segmentation with SAM3**|Heyu Sun et.al.|[2612.34499](http://arxiv.org/abs/2612.34499)|null|
 |**2026-12-20**|**AwSAM: One-Shot Vocabulary-Free Segmentation of Anything with SAM-3**|Deepank Kumar Singh et.al.|[2612.33114](http://arxiv.org/abs/2612.33114)|null|
 |**2026-12-20**|**Minimally Intrusive Distribution Regularization for End-to-End Latent World Models**|Zhongliang Yu et.al.|[2612.32733](http://arxiv.org/abs/2612.32733)|null|
 |**2026-12-19**|**Evaluating the Resilience of Quantized DNN Models under Microscaling Data Formats**|Jinghao Wen et.al.|[2612.32523](http://arxiv.org/abs/2612.32523)|null|
@@ -4392,7 +4400,7 @@ layout: default
 |**2026-12-16**|**Joint Image and Segmentation Mask Generation via Layout-Conditioned Diffusion Transformers for Low-Data Segmentation Dataset Augmentation**|Alex Senden et.al.|[2612.26806](http://arxiv.org/abs/2612.26806)|null|
 |**2026-12-16**|**CoFields: Learning Continuous Co-Membership Fields for 3D Instance Segmentation**|Hongjung Lee et.al.|[2612.26390](http://arxiv.org/abs/2612.26390)|null|
 |**2026-12-15**|**SegFactuals: Formalising and Generating Counterfactual Explanations for Semantic Segmentation**|Nikolai Röhrich et.al.|[2612.25396](http://arxiv.org/abs/2612.25396)|null|
-|**2026-12-15**|**ENGRAM: Associative Recall for Prolonged Test-Time Adaptation**|Dwarikanath Mahapatra et.al.|[2612.24945](http://arxiv.org/abs/2612.24945)|null|
+|**2026-12-21**|**ENGRAM: Associative Recall for Prolonged Test-Time Adaptation**|Dwarikanath Mahapatra et.al.|[2612.24945](http://arxiv.org/abs/2612.24945)|null|
 |**2026-12-15**|**MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series**|Gatien Chenu et.al.|[2612.24898](http://arxiv.org/abs/2612.24898)|null|
 |**2026-12-15**|**Navigating Experts, Merging Online: LoRA Retrieval and Fusion for Continual Adaptation in Semantic Segmentation**|Michele Antonazzi et.al.|[2612.24711](http://arxiv.org/abs/2612.24711)|null|
 |**2026-12-15**|**Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models**|Filip Wolf et.al.|[2612.24482](http://arxiv.org/abs/2612.24482)|null|
