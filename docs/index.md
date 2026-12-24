@@ -7,7 +7,7 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.23
+## Updated on 2026.12.24
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## SLAM
@@ -2934,6 +2934,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-23**|**Seeing through the instrument: Online reconstruction of occluded 3D surgical scenes via tracking-guided multimodal inpainting**|Wenzhi Yao et.al.|[2612.38309](http://arxiv.org/abs/2612.38309)|null|
+|**2026-12-23**|**Outlier Rejection for 3D Imaging Sonar via Isotonic Regression**|Jiayi Su et.al.|[2612.38246](http://arxiv.org/abs/2612.38246)|null|
+|**2026-12-22**|**Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map**|Mihai Pîrvu et.al.|[2612.36778](http://arxiv.org/abs/2612.36778)|null|
 |**2026-12-22**|**Geo-Omni: Global Context-Awareness for Geometrically Consistent Omnidirectional Stereo Matching**|Yuzhou Wang et.al.|[2612.36254](http://arxiv.org/abs/2612.36254)|null|
 |**2026-12-21**|**HistGeo-SLAM: Reliable Historical Geometry Fusion for Underwater Gaussian Splatting SLAM**|Xuanwei An et.al.|[2612.34292](http://arxiv.org/abs/2612.34292)|null|
 |**2026-12-21**|**DriveCache: On-Board Compute Caching for Scalable Vehicular Edge Computing Networks**|Suvarthi Sarkar et.al.|[2612.34149](http://arxiv.org/abs/2612.34149)|null|
