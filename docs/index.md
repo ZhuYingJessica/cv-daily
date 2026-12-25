@@ -7,7 +7,7 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.24
+## Updated on 2026.12.25
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## SLAM
@@ -2934,6 +2934,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**DeCoRF-Net: Depth Consistency Enhancement and Cross-Modal Residual Fusion for Small Object Detection in UAV Imagery**|Jinqi Bai et.al.|[2612.40617](http://arxiv.org/abs/2612.40617)|null|
+|**2026-12-24**|**GeoLayerLast: Geometry-Guided Monocular Layer-Last Depth Estimation**|Jianbo Li et.al.|[2612.40445](http://arxiv.org/abs/2612.40445)|**[link](https://github.com/jianboer/GeoLayerLast)**|
 |**2026-12-23**|**Seeing through the instrument: Online reconstruction of occluded 3D surgical scenes via tracking-guided multimodal inpainting**|Wenzhi Yao et.al.|[2612.38309](http://arxiv.org/abs/2612.38309)|null|
 |**2026-12-23**|**Outlier Rejection for 3D Imaging Sonar via Isotonic Regression**|Jiayi Su et.al.|[2612.38246](http://arxiv.org/abs/2612.38246)|null|
 |**2026-12-22**|**Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map**|Mihai Pîrvu et.al.|[2612.36778](http://arxiv.org/abs/2612.36778)|null|
@@ -2941,7 +2943,7 @@ layout: default
 |**2026-12-21**|**HistGeo-SLAM: Reliable Historical Geometry Fusion for Underwater Gaussian Splatting SLAM**|Xuanwei An et.al.|[2612.34292](http://arxiv.org/abs/2612.34292)|null|
 |**2026-12-21**|**DriveCache: On-Board Compute Caching for Scalable Vehicular Edge Computing Networks**|Suvarthi Sarkar et.al.|[2612.34149](http://arxiv.org/abs/2612.34149)|null|
 |**2026-12-19**|**Seeing Through in Order: Multi-Layer Depth Estimation with Explicit Layer Existence and Raw-Depth Supervision**|Zihao Wang et.al.|[2612.32322](http://arxiv.org/abs/2612.32322)|null|
-|**2026-12-18**|**TTT-360: Geometry-Guided Test-Time Training for Zero-Shot Panoramic Depth Estimation**|Jiayi Yuan et.al.|[2612.30232](http://arxiv.org/abs/2612.30232)|null|
+|**2026-12-23**|**TTT-360: Geometry-Guided Test-Time Training for Zero-Shot Panoramic Depth Estimation**|Jiayi Yuan et.al.|[2612.30232](http://arxiv.org/abs/2612.30232)|null|
 |**2026-12-18**|**SHARP: Stealthy Adversarial Road Patch Attack on Monocular Depth Estimation**|Jiyoon Kim et.al.|[2612.30118](http://arxiv.org/abs/2612.30118)|null|
 |**2026-12-18**|**C4RT: Complete 4D Reconstruction and Tracking, No Surface Left Behind**|Tuan Duc Ngo et.al.|[2612.29812](http://arxiv.org/abs/2612.29812)|null|
 |**2026-12-17**|**StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching**|Israel Ben David et.al.|[2612.29130](http://arxiv.org/abs/2612.29130)|null|
