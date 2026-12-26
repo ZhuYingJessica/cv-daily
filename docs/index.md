@@ -7,7 +7,7 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.25
+## Updated on 2026.12.26
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## SLAM
@@ -4382,6 +4382,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**PointCRO: Class-Competition Relative Optimization for Point Cloud Segmentation**|Xinxing Yu et.al.|[2612.41213](http://arxiv.org/abs/2612.41213)|null|
+|**2026-12-24**|**ComplexLU: An Evidence-Assisted Multi-Modal Dataset for Complex Land-Use Segmentation**|Guanjun Zhou et.al.|[2612.40959](http://arxiv.org/abs/2612.40959)|null|
+|**2026-12-24**|**Beyond the Blue: Learning a Shared Underwater Prior for Semantic Segmentation**|Yibo Zhang et.al.|[2612.40855](http://arxiv.org/abs/2612.40855)|null|
 |**2026-12-22**|**CMM-Adapter: Cross-Modal Mixture of Adapters for RGB-X Semantic Segmentation**|Jinpeng Chen et.al.|[2612.36613](http://arxiv.org/abs/2612.36613)|null|
 |**2026-12-22**|**Distributional Residual Adaptation for Open-Vocabulary Segmentation**|Jianhua Yang et.al.|[2612.36204](http://arxiv.org/abs/2612.36204)|null|
 |**2026-12-21**|**TopoRadar: Learning Persistent Topological Structure for Multi-View Radar Semantic Segmentation**|Ali Zia et.al.|[2612.34784](http://arxiv.org/abs/2612.34784)|null|

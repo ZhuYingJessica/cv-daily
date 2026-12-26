@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.25
+## Updated on 2026.12.26
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -1462,12 +1462,15 @@
 |**2019-01-29**|**Monocular Depth Estimation: A Survey**|Amlaan Bhoi et.al.|[1901.09402](http://arxiv.org/abs/1901.09402)|null|
 |**2018-09-13**|**Monocular Depth Estimation by Learning from Heterogeneous Datasets**|Akhil Gurram et.al.|[1803.08018](http://arxiv.org/abs/1803.08018)|null|
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## Semactic Segmentation
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**PointCRO: Class-Competition Relative Optimization for Point Cloud Segmentation**|Xinxing Yu et.al.|[2612.41213](http://arxiv.org/abs/2612.41213)|null|
+|**2026-12-24**|**ComplexLU: An Evidence-Assisted Multi-Modal Dataset for Complex Land-Use Segmentation**|Guanjun Zhou et.al.|[2612.40959](http://arxiv.org/abs/2612.40959)|null|
+|**2026-12-24**|**Beyond the Blue: Learning a Shared Underwater Prior for Semantic Segmentation**|Yibo Zhang et.al.|[2612.40855](http://arxiv.org/abs/2612.40855)|null|
 |**2026-12-22**|**CMM-Adapter: Cross-Modal Mixture of Adapters for RGB-X Semantic Segmentation**|Jinpeng Chen et.al.|[2612.36613](http://arxiv.org/abs/2612.36613)|null|
 |**2026-12-22**|**Distributional Residual Adaptation for Open-Vocabulary Segmentation**|Jianhua Yang et.al.|[2612.36204](http://arxiv.org/abs/2612.36204)|null|
 |**2026-12-21**|**TopoRadar: Learning Persistent Topological Structure for Multi-View Radar Semantic Segmentation**|Ali Zia et.al.|[2612.34784](http://arxiv.org/abs/2612.34784)|null|
@@ -4065,7 +4068,7 @@
 |**2016-11-15**|**Improving Spatial Codification in Semantic Segmentation**|Carles Ventura et.al.|[1505.07409](http://arxiv.org/abs/1505.07409)|null|
 |**2013-11-15**|**A Study of Actor and Action Semantic Retention in Video Supervoxel Segmentation**|Chenliang Xu et.al.|[1311.3318](http://arxiv.org/abs/1311.3318)|null|
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
