@@ -7,7 +7,7 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.28
+## Updated on 2026.12.29
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## SLAM
@@ -2934,6 +2934,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-25**|**CoMO4D: Temporally Consistent Multi-Object 4D Generation from a Single Monocular Video**|Zhenyong Wei et.al.|[2612.41988](http://arxiv.org/abs/2612.41988)|null|
+|**2026-12-25**|**ActMVS++: Online Monocular Active Reconstruction with Accurate Pose Estimation and Hierarchical Planning**|Yixuan Han et.al.|[2612.41688](http://arxiv.org/abs/2612.41688)|null|
 |**2026-12-24**|**DeCoRF-Net: Depth Consistency Enhancement and Cross-Modal Residual Fusion for Small Object Detection in UAV Imagery**|Jinqi Bai et.al.|[2612.40617](http://arxiv.org/abs/2612.40617)|null|
 |**2026-12-24**|**GeoLayerLast: Geometry-Guided Monocular Layer-Last Depth Estimation**|Jianbo Li et.al.|[2612.40445](http://arxiv.org/abs/2612.40445)|**[link](https://github.com/jianboer/GeoLayerLast)**|
 |**2026-12-23**|**Seeing through the instrument: Online reconstruction of occluded 3D surgical scenes via tracking-guided multimodal inpainting**|Wenzhi Yao et.al.|[2612.38309](http://arxiv.org/abs/2612.38309)|null|
@@ -4382,6 +4384,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-26**|**CORVA: Contract-Orchestrated Visual Agents for Machine Learning Engineering**|Xin Xu et.al.|[2612.42961](http://arxiv.org/abs/2612.42961)|null|
 |**2026-12-24**|**PointCRO: Class-Competition Relative Optimization for Point Cloud Segmentation**|Xinxing Yu et.al.|[2612.41213](http://arxiv.org/abs/2612.41213)|null|
 |**2026-12-24**|**ComplexLU: An Evidence-Assisted Multi-Modal Dataset for Complex Land-Use Segmentation**|Guanjun Zhou et.al.|[2612.40959](http://arxiv.org/abs/2612.40959)|null|
 |**2026-12-24**|**Beyond the Blue: Learning a Shared Underwater Prior for Semantic Segmentation**|Yibo Zhang et.al.|[2612.40855](http://arxiv.org/abs/2612.40855)|null|
@@ -4408,7 +4411,7 @@ layout: default
 |**2026-12-16**|**Joint Image and Segmentation Mask Generation via Layout-Conditioned Diffusion Transformers for Low-Data Segmentation Dataset Augmentation**|Alex Senden et.al.|[2612.26806](http://arxiv.org/abs/2612.26806)|null|
 |**2026-12-16**|**CoFields: Learning Continuous Co-Membership Fields for 3D Instance Segmentation**|Hongjung Lee et.al.|[2612.26390](http://arxiv.org/abs/2612.26390)|null|
 |**2026-12-15**|**SegFactuals: Formalising and Generating Counterfactual Explanations for Semantic Segmentation**|Nikolai Röhrich et.al.|[2612.25396](http://arxiv.org/abs/2612.25396)|null|
-|**2026-12-21**|**ENGRAM: Associative Recall for Prolonged Test-Time Adaptation**|Dwarikanath Mahapatra et.al.|[2612.24945](http://arxiv.org/abs/2612.24945)|null|
+|**2026-12-25**|**ENGRAM: Associative Recall for Prolonged Test-Time Adaptation**|Dwarikanath Mahapatra et.al.|[2612.24945](http://arxiv.org/abs/2612.24945)|null|
 |**2026-12-15**|**MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series**|Gatien Chenu et.al.|[2612.24898](http://arxiv.org/abs/2612.24898)|null|
 |**2026-12-15**|**Navigating Experts, Merging Online: LoRA Retrieval and Fusion for Continual Adaptation in Semantic Segmentation**|Michele Antonazzi et.al.|[2612.24711](http://arxiv.org/abs/2612.24711)|null|
 |**2026-12-15**|**Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models**|Filip Wolf et.al.|[2612.24482](http://arxiv.org/abs/2612.24482)|null|
