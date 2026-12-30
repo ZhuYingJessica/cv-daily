@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.29
+## Updated on 2026.12.30
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -18,10 +18,15 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-29**|**MonoEndoPos: Monocular Metric Position Estimation for Tendon-Driven Endoscopic Robots Using Vision-Hysteresis Fusion**|Dong-Geol Lee et.al.|[2612.46093](http://arxiv.org/abs/2612.46093)|null|
+|**2026-12-28**|**VeroDepth: From Feature Fusion to Multi-Scale Belief Verification for Radar-Camera Depth Estimation**|Yanzhang Ren et.al.|[2612.45033](http://arxiv.org/abs/2612.45033)|**[link](https://github.com/YanzhangRen/VeroDepth)**|
+|**2026-12-28**|**Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction**|Alexandros Benetatos et.al.|[2612.44439](http://arxiv.org/abs/2612.44439)|null|
+|**2026-12-28**|**1080p Video Transmission at 1 kbps**|Xuelong Li et.al.|[2612.44113](http://arxiv.org/abs/2612.44113)|null|
+|**2026-12-16**|**GPR-Urban-VN: A Physics-Validated Dual-Frequency Benchmark for Subsurface Detection and Depth Estimation in Tropical Urban Pavements**|Dinh-Nguyen Tu et.al.|[2612.43178](http://arxiv.org/abs/2612.43178)|null|
 |**2026-12-25**|**CoMO4D: Temporally Consistent Multi-Object 4D Generation from a Single Monocular Video**|Zhenyong Wei et.al.|[2612.41988](http://arxiv.org/abs/2612.41988)|null|
 |**2026-12-25**|**ActMVS++: Online Monocular Active Reconstruction with Accurate Pose Estimation and Hierarchical Planning**|Yixuan Han et.al.|[2612.41688](http://arxiv.org/abs/2612.41688)|null|
 |**2026-12-24**|**DeCoRF-Net: Depth Consistency Enhancement and Cross-Modal Residual Fusion for Small Object Detection in UAV Imagery**|Jinqi Bai et.al.|[2612.40617](http://arxiv.org/abs/2612.40617)|null|
-|**2026-12-24**|**GeoLayerLast: Geometry-Guided Monocular Layer-Last Depth Estimation**|Jianbo Li et.al.|[2612.40445](http://arxiv.org/abs/2612.40445)|**[link](https://github.com/jianboer/GeoLayerLast)**|
+|**2026-12-24**|**GeoLayerLast: Geometry-Guided Monocular Layer-Last Depth Estimation**|Jianbo Li et.al.|[2612.40445](http://arxiv.org/abs/2612.40445)|null|
 |**2026-12-23**|**Seeing through the instrument: Online reconstruction of occluded 3D surgical scenes via tracking-guided multimodal inpainting**|Wenzhi Yao et.al.|[2612.38309](http://arxiv.org/abs/2612.38309)|null|
 |**2026-12-23**|**Outlier Rejection for 3D Imaging Sonar via Isotonic Regression**|Jiayi Su et.al.|[2612.38246](http://arxiv.org/abs/2612.38246)|null|
 |**2026-12-22**|**Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map**|Mihai Pîrvu et.al.|[2612.36778](http://arxiv.org/abs/2612.36778)|null|
@@ -36,13 +41,14 @@
 |**2026-12-17**|**A physically motivated layered-interface model for mapping alpine snowpack stratigraphy using SAR tomography**|Luca Mantuanoa et.al.|[2612.28392](http://arxiv.org/abs/2612.28392)|null|
 |**2026-12-17**|**Privacy-Preserving Token Adaptation for Geometric Foundation Models**|Yunpeng Zhou et.al.|[2612.28099](http://arxiv.org/abs/2612.28099)|null|
 |**2026-12-17**|**PanoViT: Applying Spherical Geometry to Vision Transformers for Efficient 360° Panoramic Understanding**|Eunji Chon et.al.|[2612.27824](http://arxiv.org/abs/2612.27824)|null|
-|**2026-12-16**|**RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis**|Tao Wang et.al.|[2612.26485](http://arxiv.org/abs/2612.26485)|null|
+|**2026-12-28**|**RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis**|Tao Wang et.al.|[2612.26485](http://arxiv.org/abs/2612.26485)|null|
 |**2026-12-16**|**Beyond Token Counts: Efficient Video Encoding Across Tasks**|Michael Dorkenwald et.al.|[2612.26345](http://arxiv.org/abs/2612.26345)|null|
 |**2026-12-16**|**SPECTRA: A Stereo Event Camera Driving Dataset for Multimodal Perception**|Jihed Dachraoui et.al.|[2612.26043](http://arxiv.org/abs/2612.26043)|null|
 |**2026-12-15**|**MapSplat: Feed-Forward Geometry Beyond Visible Surfaces**|Mehar Khurana et.al.|[2612.25145](http://arxiv.org/abs/2612.25145)|null|
 |**2026-12-15**|**IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing**|Yidong Huang et.al.|[2612.25016](http://arxiv.org/abs/2612.25016)|null|
 |**2026-12-15**|**Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video**|Pingxin Ku et.al.|[2612.24835](http://arxiv.org/abs/2612.24835)|null|
 |**2026-12-14**|**VGGM-Nexus: Unified Visual Geometry-Grounded Model**|Chen Zhao et.al.|[2612.22103](http://arxiv.org/abs/2612.22103)|null|
+|**2026-12-28**|**ShadowScape: Joint Shape and Shadow Modeling for Layout-Guided Remote Sensing Image Generation**|Xiao Ling et.al.|[2612.21923](http://arxiv.org/abs/2612.21923)|null|
 |**2026-12-14**|**ADEPT: Robust Generative Depth Estimation from Any Depth Prompt**|Kun Wang et.al.|[2612.21774](http://arxiv.org/abs/2612.21774)|null|
 |**2026-12-14**|**OS-Omni: Optimal Selection of Geometric Features for Unsupervised Omnidirectional Stereo Matching**|Jaemyeong Lee et.al.|[2612.21741](http://arxiv.org/abs/2612.21741)|null|
 |**2026-12-13**|**StereoHOI: Metric 3D Hand-Object Interaction Recovery from Egocentric Stereo Videos**|Qiwei Wang et.al.|[2612.21135](http://arxiv.org/abs/2612.21135)|null|
@@ -1464,12 +1470,17 @@
 |**2019-01-29**|**Monocular Depth Estimation: A Survey**|Amlaan Bhoi et.al.|[1901.09402](http://arxiv.org/abs/1901.09402)|null|
 |**2018-09-13**|**Monocular Depth Estimation by Learning from Heterogeneous Datasets**|Akhil Gurram et.al.|[1803.08018](http://arxiv.org/abs/1803.08018)|null|
 
-<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261230>back to top</a>)</p>
 
 ## Semactic Segmentation
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-29**|**U3M: Unbiased Multiscale Modal Fusion Model for Multimodal Semantic Segmentation**|Bingyu Li et.al.|[2612.46215](http://arxiv.org/abs/2612.46215)|null|
+|**2026-12-28**|**Beyond Invariance: Learning Typed Multiview Representations**|Ashley Leung et.al.|[2612.45388](http://arxiv.org/abs/2612.45388)|null|
+|**2026-12-28**|**GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing**|Parikshit Singh Rathore et.al.|[2612.45225](http://arxiv.org/abs/2612.45225)|null|
+|**2026-12-28**|**T3ssera: Generative Low-Poly Semantic Scene Reconstruction from Images**|Atsuhiro Noguchi et.al.|[2612.45052](http://arxiv.org/abs/2612.45052)|null|
+|**2026-12-27**|**Scene-SSM: A World-Anchored State Space Memory for Streaming LiDAR Semantic Segmentation**|Sheng-Wei Chan et.al.|[2612.43317](http://arxiv.org/abs/2612.43317)|null|
 |**2026-12-26**|**CORVA: Contract-Orchestrated Visual Agents for Machine Learning Engineering**|Xin Xu et.al.|[2612.42961](http://arxiv.org/abs/2612.42961)|null|
 |**2026-12-24**|**PointCRO: Class-Competition Relative Optimization for Point Cloud Segmentation**|Xinxing Yu et.al.|[2612.41213](http://arxiv.org/abs/2612.41213)|null|
 |**2026-12-24**|**ComplexLU: An Evidence-Assisted Multi-Modal Dataset for Complex Land-Use Segmentation**|Guanjun Zhou et.al.|[2612.40959](http://arxiv.org/abs/2612.40959)|null|
@@ -1479,7 +1490,7 @@
 |**2026-12-21**|**TopoRadar: Learning Persistent Topological Structure for Multi-View Radar Semantic Segmentation**|Ali Zia et.al.|[2612.34784](http://arxiv.org/abs/2612.34784)|null|
 |**2026-12-21**|**Each Camera Teaches the Other: Cross-Sensor Feature Prediction for Semi-Supervised Visible-Infrared Perception**|Prashant Pandey et.al.|[2612.34564](http://arxiv.org/abs/2612.34564)|null|
 |**2026-12-21**|**Unifying Training-Free Underwater Open-Vocabulary Segmentation with SAM3**|Heyu Sun et.al.|[2612.34499](http://arxiv.org/abs/2612.34499)|null|
-|**2026-12-20**|**AwSAM: One-Shot Vocabulary-Free Segmentation of Anything with SAM-3**|Deepank Kumar Singh et.al.|[2612.33114](http://arxiv.org/abs/2612.33114)|null|
+|**2026-12-29**|**AwSAM: One-Shot Vocabulary-Free Segmentation of Anything with SAM-3**|Deepank Kumar Singh et.al.|[2612.33114](http://arxiv.org/abs/2612.33114)|null|
 |**2026-12-20**|**Minimally Intrusive Distribution Regularization for End-to-End Latent World Models**|Zhongliang Yu et.al.|[2612.32733](http://arxiv.org/abs/2612.32733)|null|
 |**2026-12-19**|**Evaluating the Resilience of Quantized DNN Models under Microscaling Data Formats**|Jinghao Wen et.al.|[2612.32523](http://arxiv.org/abs/2612.32523)|null|
 |**2026-12-19**|**What from Tokens, Where from Pixels: A Lightweight Image-Guided Segmentation Head for Geospatial Foundation Models**|Giuseppe Guarino et.al.|[2612.32332](http://arxiv.org/abs/2612.32332)|null|
@@ -4071,7 +4082,7 @@
 |**2016-11-15**|**Improving Spatial Codification in Semantic Segmentation**|Carles Ventura et.al.|[1505.07409](http://arxiv.org/abs/1505.07409)|null|
 |**2013-11-15**|**A Study of Actor and Action Semantic Retention in Video Supervoxel Segmentation**|Chenliang Xu et.al.|[1311.3318](http://arxiv.org/abs/1311.3318)|null|
 
-<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261230>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
