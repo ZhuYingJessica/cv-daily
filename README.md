@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.30
+## Updated on 2026.12.31
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -18,8 +18,14 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-30**|**Physical-Prior-Guided Camera-Sonar Fusion for Underwater Metric Depth Estimation**|Hang Xu et.al.|[2612.48226](http://arxiv.org/abs/2612.48226)|null|
+|**2026-12-30**|**DriveWeave: Feed-Forward Dynamic Scene Geometry for Autonomous Driving**|Jiyang Xu et.al.|[2612.48186](http://arxiv.org/abs/2612.48186)|null|
+|**2026-12-30**|**When RGB goes blind: Robust Depth Estimation via Event-LiDAR Fusion**|Wenhua Ding et.al.|[2612.47901](http://arxiv.org/abs/2612.47901)|null|
+|**2026-12-30**|**NEBULA: A Spherical Representation for Panoramic Depth Estimation**|Jerome Quenum et.al.|[2612.47882](http://arxiv.org/abs/2612.47882)|null|
+|**2026-12-30**|**AppiaDet: A Deployable Drivable Area Detection Network with Interpretable Geometric Feature Transformation and Infusion**|Yu Ma et.al.|[2612.47790](http://arxiv.org/abs/2612.47790)|null|
+|**2026-12-29**|**FATE: Finetuning Vision Foundation Models to Unleash the Unified Test-Time Learning Ability**|Deyu Chen et.al.|[2612.47253](http://arxiv.org/abs/2612.47253)|null|
 |**2026-12-29**|**MonoEndoPos: Monocular Metric Position Estimation for Tendon-Driven Endoscopic Robots Using Vision-Hysteresis Fusion**|Dong-Geol Lee et.al.|[2612.46093](http://arxiv.org/abs/2612.46093)|null|
-|**2026-12-28**|**VeroDepth: From Feature Fusion to Multi-Scale Belief Verification for Radar-Camera Depth Estimation**|Yanzhang Ren et.al.|[2612.45033](http://arxiv.org/abs/2612.45033)|**[link](https://github.com/YanzhangRen/VeroDepth)**|
+|**2026-12-28**|**VeroDepth: From Feature Fusion to Multi-Scale Belief Verification for Radar-Camera Depth Estimation**|Yanzhang Ren et.al.|[2612.45033](http://arxiv.org/abs/2612.45033)|null|
 |**2026-12-28**|**Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction**|Alexandros Benetatos et.al.|[2612.44439](http://arxiv.org/abs/2612.44439)|null|
 |**2026-12-28**|**1080p Video Transmission at 1 kbps**|Xuelong Li et.al.|[2612.44113](http://arxiv.org/abs/2612.44113)|null|
 |**2026-12-16**|**GPR-Urban-VN: A Physics-Validated Dual-Frequency Benchmark for Subsurface Detection and Depth Estimation in Tropical Urban Pavements**|Dinh-Nguyen Tu et.al.|[2612.43178](http://arxiv.org/abs/2612.43178)|null|
@@ -1470,12 +1476,15 @@
 |**2019-01-29**|**Monocular Depth Estimation: A Survey**|Amlaan Bhoi et.al.|[1901.09402](http://arxiv.org/abs/1901.09402)|null|
 |**2018-09-13**|**Monocular Depth Estimation by Learning from Heterogeneous Datasets**|Akhil Gurram et.al.|[1803.08018](http://arxiv.org/abs/1803.08018)|null|
 
-<p align=right>(<a href=#updated-on-20261230>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
 ## Semactic Segmentation
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-30**|**RVWNet: Range-View Wavelet Networks for LiDAR Semantic Segmentation**|Guoping Wang et.al.|[2612.47798](http://arxiv.org/abs/2612.47798)|null|
+|**2026-12-30**|**AppiaDet: A Deployable Drivable Area Detection Network with Interpretable Geometric Feature Transformation and Infusion**|Yu Ma et.al.|[2612.47790](http://arxiv.org/abs/2612.47790)|null|
+|**2026-12-30**|**Stratified Pixel Supervision for Adapting Pretrained Semantic Segmentation Models**|Yi Liu et.al.|[2612.47751](http://arxiv.org/abs/2612.47751)|null|
 |**2026-12-29**|**U3M: Unbiased Multiscale Modal Fusion Model for Multimodal Semantic Segmentation**|Bingyu Li et.al.|[2612.46215](http://arxiv.org/abs/2612.46215)|null|
 |**2026-12-28**|**Beyond Invariance: Learning Typed Multiview Representations**|Ashley Leung et.al.|[2612.45388](http://arxiv.org/abs/2612.45388)|null|
 |**2026-12-28**|**GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing**|Parikshit Singh Rathore et.al.|[2612.45225](http://arxiv.org/abs/2612.45225)|null|
@@ -4082,7 +4091,7 @@
 |**2016-11-15**|**Improving Spatial Codification in Semantic Segmentation**|Carles Ventura et.al.|[1505.07409](http://arxiv.org/abs/1505.07409)|null|
 |**2013-11-15**|**A Study of Actor and Action Semantic Retention in Video Supervoxel Segmentation**|Chenliang Xu et.al.|[1311.3318](http://arxiv.org/abs/1311.3318)|null|
 
-<p align=right>(<a href=#updated-on-20261230>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
