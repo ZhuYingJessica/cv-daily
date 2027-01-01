@@ -7,7 +7,7 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.31
+## Updated on 2027.01.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## SLAM
@@ -2934,6 +2934,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**PHAME: Polar Hierarchical Adaptive Multi-task Encoder for Joint 3D Detection and Occupancy Prediction**|Yong Du et.al.|[2612.50817](http://arxiv.org/abs/2612.50817)|null|
+|**2026-12-30**|**SHaRe: Stereo 3D Hand Reconstruction from Egocentric Videos in the Wild**|Xinhai Chang et.al.|[2612.49221](http://arxiv.org/abs/2612.49221)|null|
 |**2026-12-30**|**Physical-Prior-Guided Camera-Sonar Fusion for Underwater Metric Depth Estimation**|Hang Xu et.al.|[2612.48226](http://arxiv.org/abs/2612.48226)|null|
 |**2026-12-30**|**DriveWeave: Feed-Forward Dynamic Scene Geometry for Autonomous Driving**|Jiyang Xu et.al.|[2612.48186](http://arxiv.org/abs/2612.48186)|null|
 |**2026-12-30**|**When RGB goes blind: Robust Depth Estimation via Event-LiDAR Fusion**|Wenhua Ding et.al.|[2612.47901](http://arxiv.org/abs/2612.47901)|null|
@@ -2950,7 +2952,7 @@ layout: default
 |**2026-12-24**|**DeCoRF-Net: Depth Consistency Enhancement and Cross-Modal Residual Fusion for Small Object Detection in UAV Imagery**|Jinqi Bai et.al.|[2612.40617](http://arxiv.org/abs/2612.40617)|null|
 |**2026-12-24**|**GeoLayerLast: Geometry-Guided Monocular Layer-Last Depth Estimation**|Jianbo Li et.al.|[2612.40445](http://arxiv.org/abs/2612.40445)|null|
 |**2026-12-23**|**Seeing through the instrument: Online reconstruction of occluded 3D surgical scenes via tracking-guided multimodal inpainting**|Wenzhi Yao et.al.|[2612.38309](http://arxiv.org/abs/2612.38309)|null|
-|**2026-12-23**|**Outlier Rejection for 3D Imaging Sonar via Isotonic Regression**|Jiayi Su et.al.|[2612.38246](http://arxiv.org/abs/2612.38246)|null|
+|**2026-12-31**|**Outlier Rejection for 3D Imaging Sonar via Isotonic Regression**|Jiayi Su et.al.|[2612.38246](http://arxiv.org/abs/2612.38246)|null|
 |**2026-12-22**|**Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map**|Mihai Pîrvu et.al.|[2612.36778](http://arxiv.org/abs/2612.36778)|null|
 |**2026-12-22**|**Geo-Omni: Global Context-Awareness for Geometrically Consistent Omnidirectional Stereo Matching**|Yuzhou Wang et.al.|[2612.36254](http://arxiv.org/abs/2612.36254)|null|
 |**2026-12-21**|**HistGeo-SLAM: Reliable Historical Geometry Fusion for Underwater Gaussian Splatting SLAM**|Xuanwei An et.al.|[2612.34292](http://arxiv.org/abs/2612.34292)|null|
@@ -4396,6 +4398,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**SAIS-Net: Structure-Aware Instance Segmentation Network for Robotic Embryo Biopsy**|Lin Wang et.al.|[2612.49814](http://arxiv.org/abs/2612.49814)|null|
 |**2026-12-30**|**RVWNet: Range-View Wavelet Networks for LiDAR Semantic Segmentation**|Guoping Wang et.al.|[2612.47798](http://arxiv.org/abs/2612.47798)|null|
 |**2026-12-30**|**AppiaDet: A Deployable Drivable Area Detection Network with Interpretable Geometric Feature Transformation and Infusion**|Yu Ma et.al.|[2612.47790](http://arxiv.org/abs/2612.47790)|null|
 |**2026-12-30**|**Stratified Pixel Supervision for Adapting Pretrained Semantic Segmentation Models**|Yi Liu et.al.|[2612.47751](http://arxiv.org/abs/2612.47751)|null|
