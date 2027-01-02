@@ -7,7 +7,7 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2027.01.01
+## Updated on 2027.01.02
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## SLAM
@@ -2935,7 +2935,7 @@ layout: default
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
 |**2026-12-31**|**PHAME: Polar Hierarchical Adaptive Multi-task Encoder for Joint 3D Detection and Occupancy Prediction**|Yong Du et.al.|[2612.50817](http://arxiv.org/abs/2612.50817)|null|
-|**2026-12-30**|**SHaRe: Stereo 3D Hand Reconstruction from Egocentric Videos in the Wild**|Xinhai Chang et.al.|[2612.49221](http://arxiv.org/abs/2612.49221)|null|
+|**2026-12-30**|**SHaRe: Stereo 3D Hand Reconstruction from Egocentric Videos in the Wild**|Xinhai Chang et.al.|[2612.49221](http://arxiv.org/abs/2612.49221)|**[link](https://github.com/DepthCore-Intelligence/SHaRe)**|
 |**2026-12-30**|**Physical-Prior-Guided Camera-Sonar Fusion for Underwater Metric Depth Estimation**|Hang Xu et.al.|[2612.48226](http://arxiv.org/abs/2612.48226)|null|
 |**2026-12-30**|**DriveWeave: Feed-Forward Dynamic Scene Geometry for Autonomous Driving**|Jiyang Xu et.al.|[2612.48186](http://arxiv.org/abs/2612.48186)|null|
 |**2026-12-30**|**When RGB goes blind: Robust Depth Estimation via Event-LiDAR Fusion**|Wenhua Ding et.al.|[2612.47901](http://arxiv.org/abs/2612.47901)|null|
@@ -4398,6 +4398,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**ARISA: Adaptive Residual Image Sampling Architecture for UAV LiDAR Point Cloud Semantic Segmentation Using Multimodality**|Saqib Alam Ansari et.al.|[2612.51029](http://arxiv.org/abs/2612.51029)|null|
+|**2026-12-31**|**DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks**|Xin Xing et.al.|[2612.51005](http://arxiv.org/abs/2612.51005)|null|
 |**2026-12-31**|**SAIS-Net: Structure-Aware Instance Segmentation Network for Robotic Embryo Biopsy**|Lin Wang et.al.|[2612.49814](http://arxiv.org/abs/2612.49814)|null|
 |**2026-12-30**|**RVWNet: Range-View Wavelet Networks for LiDAR Semantic Segmentation**|Guoping Wang et.al.|[2612.47798](http://arxiv.org/abs/2612.47798)|null|
 |**2026-12-30**|**AppiaDet: A Deployable Drivable Area Detection Network with Interpretable Geometric Feature Transformation and Infusion**|Yu Ma et.al.|[2612.47790](http://arxiv.org/abs/2612.47790)|null|
